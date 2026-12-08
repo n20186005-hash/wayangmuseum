@@ -1,0 +1,141 @@
+---
+import type { destination } from '../data/nearby';
+import type { Locale } from '../data/site';
+import type { TopicContent } from '../data/topics';
+
+interface Props {
+  visit: NonNullable<ReturnType<typeof destination>>;
+  content: TopicContent;
+  locale: Locale;
+}
+
+const { visit, content, locale } = Astro.props;
+const id = locale === 'id';
+const profile = visit.profile!;
+const source = profile.source ?? visit.source;
+const duration = `${profile.duration} ${id ? 'menit' : 'minutes'}`;
+const highlight = visit.isNew ? content.sections.find(section => section.id === 'rencana') : undefined;
+const walk = visit.isNew ? content.sections.find(section => section.id === 'kombinasi') : undefined;
+const photo = visit.isNew ? content.sections.find(section => section.id === 'foto') : undefined;
+const details = content.sections.filter(section => section !== highlight && section !== walk && section !== photo);
+const route = [
+  id ? `Mulai dari ${profile.entrance}.` : `Start at ${profile.entrance}.`,
+  ...(walk?.paragraphs ?? [visit.access ?? profile.notice]),
+];
+---
+<section id="jelajahi" class="section">
+  <div class="wrap">
+    <h2>{id ? `Jelajahi ${visit.label}` : `Explore ${visit.label}`}</h2>
+    <p>{content.lead}</p>
+
+  </div>
+</section>
+<section id="saran-kunjungan" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Saran kunjungan' : 'Visit tips'}</h2>
+    <p>{id ? `Siapkan sekitar ${duration} di lokasi, di luar waktu perjalanan.` : `Allow about ${duration} on site, plus travel time.`}</p>
+  </div>
+</section>
+<section id="rencana" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Daya tarik utama' : 'Highlights'}</h2>
+    {highlight?.paragraphs ? highlight.paragraphs.map(text => <p>{text}</p>) : <p>{profile.kind}</p>}
+  </div>
+</section>
+<section id="pengelola" class="section soft">
+  <div class="wrap">
+    <h2>{id ? `Tentang ${visit.label}` : `About ${visit.label}`}</h2>
+    {visit.management ? (
+      <p>{visit.management.description}</p>
+    ) : visit.manager ? (
+      <p>{id ? `Pengelola: ${visit.manager}.` : `Operator: ${visit.manager}.`}</p>
+    ) : <p>{profile.entrance}</p>}
+    <a href={visit.management?.source ?? visit.source}>{id ? 'Informasi pengelolaan dan lokasi' : 'Management and destination information'} ↗</a>
+  </div>
+</section>
+<section id="informasi-dasar" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Informasi dasar' : 'At a glance'}</h2>
+    <table class="visitor-facts">
+      <tbody>
+        <tr><th scope="row">{id ? 'Nama' : 'Name'}</th><td>{visit.label}</td></tr>
+        <tr><th scope="row">{id ? 'Jenis tempat' : 'Type'}</th><td>{profile.kind}</td></tr>
+        <tr><th scope="row">{id ? 'Alamat' : 'Address'}</th><td>{visit.location}, Jakarta</td></tr>
+        <tr><th scope="row">{id ? 'Pintu masuk' : 'Entrance'}</th><td>{profile.entrance}</td></tr>
+        <tr><th scope="row">{id ? 'Durasi yang disarankan' : 'Suggested duration'}</th><td>{duration}</td></tr>
+        {visit.rating && <tr><th scope="row">{id ? 'Penilaian' : 'Rating'}</th><td><a href={visit.rating.source}>{visit.rating[locale]}</a></td></tr>}
+      </tbody>
+    </table>
+    {visit.access && <p>{visit.access}</p>}
+    <a href={visit.source}>{id ? 'Informasi tempat' : 'Destination information'} ↗</a>
+  </div>
+</section>
+<section id="jam-buka" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Jam buka' : 'Opening hours'}</h2>
+    <p>{profile.hours}</p>
+    <a href={source}>{id ? 'Lihat jadwal dan informasi kunjungan' : 'See the schedule and visitor information'} ↗</a>
+  </div>
+</section>
+<section id="tiket" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Tiket dan biaya' : 'Tickets and costs'}</h2>
+    <p>{profile.fee}</p>
+    <a href={profile.feeSource ?? source}>{id ? 'Informasi tarif' : 'Admission information'} ↗</a>
+  </div>
+</section>
+<section id="transportasi" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Cara menuju lokasi' : 'Getting there'}</h2>
+    <p>{visit.transport}</p>
+    <p>{profile.entrance}.</p>
+    <a href={visit.directions}>{id ? 'Rute dari Museum Wayang' : 'Directions from Wayang Museum'} ↗</a>
+  </div>
+</section>
+<section id="sejarah-dan-pengalaman" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Sejarah, arsitektur dan pengalaman' : 'History, architecture and experience'}</h2>
+    {visit.history && <p>{visit.history}</p>}
+    {details.map(detail => (
+      <div id={detail.id}>
+        <h3>{detail.heading}</h3>
+        {detail.paragraphs?.map(text => <p>{text}</p>)}
+        {detail.bullets && <ul class="bullets">{detail.bullets.map(text => <li>{text}</li>)}</ul>}
+      </div>
+    ))}
+  </div>
+</section>
+<section id="kombinasi" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Urutan kunjungan' : 'Suggested order'}</h2>
+    <ol class="bullets">{route.map(step => <li>{step}</li>)}</ol>
+  </div>
+</section>
+<section id="catatan-pengunjung" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Yang perlu diperhatikan' : 'Visitor notes'}</h2>
+    <p>{profile.notice}</p>
+  </div>
+</section>
+<section id="foto" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Sudut foto' : 'Photo viewpoints'}</h2>
+    {photo?.paragraphs ? photo.paragraphs.map(text => <p>{text}</p>) : <p>{id ? `Mulai dari ${profile.entrance} untuk menentukan sudut pandang tanpa menghalangi lalu lintas pengunjung.` : `Start at ${profile.entrance} to find a viewpoint clear of visitor traffic.`}</p>}
+    {visit.photo && <figure style="margin:1.5rem 0 0">
+      <img class="guide-photo" src={visit.photo.path} alt={visit.label} loading="lazy" />
+      <figcaption class="photo-note"><a href={visit.photo.source}>Wikimedia Commons</a></figcaption>
+    </figure>}
+  </div>
+</section>
+<section id="menginap" class="section">
+  <div class="wrap">
+    <h2>{id ? 'Saran menginap' : 'Where to stay'}</h2>
+    <p>{profile.lodging}</p>
+  </div>
+</section>
+
+<style>
+  .visitor-facts { width: 100%; border-collapse: collapse; margin-bottom: 1rem; }
+  .visitor-facts th, .visitor-facts td { padding: .6rem .5rem; border-bottom: 1px solid currentColor; text-align: start; vertical-align: top; }
+  .visitor-facts th { width: 34%; }
+</style>

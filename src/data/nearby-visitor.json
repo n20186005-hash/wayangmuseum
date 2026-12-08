@@ -1,0 +1,763 @@
+{
+  "jembatan-kota-intan": {
+    "duration": "15–25",
+    "id": {
+      "kind": "Jembatan bersejarah",
+      "hours": "Datang pada siang hari untuk melihat mekanisme dari tepi kanal.",
+      "fee": "Melihat jembatan dari trotoar umum tidak memerlukan tiket.",
+      "entrance": "Trotoar Kali Besar Barat di dekat Jalan Nelayan Timur",
+      "notice": "Tetap di luar pagar pembatas dan jangan berdiri di badan jalan saat memotret."
+    },
+    "en": {
+      "kind": "Historic drawbridge",
+      "hours": "Visit in daylight to see the mechanism from the canal bank.",
+      "fee": "No ticket is needed to view the bridge from the public pavement.",
+      "entrance": "Kali Besar Barat pavement near Jalan Nelayan Timur",
+      "notice": "Stay outside barriers and off the roadway when taking photos."
+    }
+  },
+  "toko-merah": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Rumah saudagar dan kafe",
+      "hours": "Rode Winkel Senin–Jumat 10.00–22.00, Sabtu–Minggu 07.00–22.00 WIB menurut Jakarta Tourism.",
+      "fee": "Fasad bebas dilihat; ruang kafe dikunjungi dengan memesan makanan atau minuman.",
+      "entrance": "Jalan Kali Besar Barat No. 11, pintu Rode Winkel",
+      "notice": "Gunakan penyeberangan resmi untuk berpindah ke sisi seberang kanal."
+    },
+    "en": {
+      "kind": "Merchant house and café",
+      "hours": "Jakarta Tourism lists Rode Winkel hours as weekdays 10:00–22:00 and weekends 07:00–22:00 WIB.",
+      "fee": "The facade is free to view. Order food or drink to use the café rooms.",
+      "entrance": "Jalan Kali Besar Barat No. 11, Rode Winkel entrance",
+      "notice": "Use a marked crossing to reach the opposite bank."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/toko-merah-jakarta-spot-ikonik-kota-tua-yang-jadi-kafe"
+  },
+  "gereja-sion": {
+    "duration": "20–30",
+    "id": {
+      "kind": "Gereja Protestan bersejarah",
+      "hours": "Pilih waktu di luar ibadah dan hubungi jemaat GPIB untuk akses interior.",
+      "fee": "Melihat eksterior dari jalan tidak memerlukan tiket; untuk kunjungan kelompok, hubungi gereja.",
+      "entrance": "Gerbang Gereja Sion di Jalan Pangeran Jayakarta",
+      "notice": "Jaga ketenangan dan minta izin sebelum memasuki ruang ibadah atau memotret."
+    },
+    "en": {
+      "kind": "Historic Protestant church",
+      "hours": "Choose a time outside services and contact the GPIB congregation about interior access.",
+      "fee": "No ticket is needed for the street view. Contact the church about group visits.",
+      "entrance": "Sion Church gate on Jalan Pangeran Jayakarta",
+      "notice": "Keep voices low and ask before entering the worship space or taking photos."
+    }
+  },
+  "cafe-batavia": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Restoran di bangunan cagar budaya",
+      "hours": "Pilih jam makan atau rehat; gunakan kontak restoran untuk jam layanan dan reservasi pada tanggal kunjungan.",
+      "fee": "Biaya mengikuti menu dan pesanan di restoran.",
+      "entrance": "Pintu Café Batavia di sisi utara Taman Fatahillah",
+      "notice": "Untuk meja jendela atau rombongan, minta tempat duduk saat melakukan reservasi."
+    },
+    "en": {
+      "kind": "Restaurant in a heritage building",
+      "hours": "Choose a meal or break and use the restaurant contact for service hours and reservations on your date.",
+      "fee": "Budget for the items you order from the restaurant menu.",
+      "entrance": "Café Batavia entrance on the north side of Fatahillah Square",
+      "notice": "Request a window table or group seating when booking."
+    },
+    "source": "https://www.cafebatavia.com/"
+  },
+  "kota-pos": {
+    "duration": "10–20",
+    "id": {
+      "kind": "Gedung kantor pos bersejarah",
+      "hours": "Lihat fasad pada siang hari; hubungi Pos Indonesia untuk jam loket.",
+      "fee": "Pengamatan dari alun-alun gratis; layanan pos mengikuti tarif kiriman.",
+      "entrance": "Sisi utara Taman Fatahillah, depan Gedung Pos Indonesia",
+      "notice": "Biarkan pintu pelanggan terbuka dan amati kotak pos dari sisi yang tidak mengganggu antrean."
+    },
+    "en": {
+      "kind": "Historic post office",
+      "hours": "View the facade in daylight and contact Pos Indonesia for counter hours.",
+      "fee": "The square-side view is free. Postal services follow mailing rates.",
+      "entrance": "North side of Fatahillah Square outside the Pos Indonesia building",
+      "notice": "Keep the customer entrance clear and view the post box away from queues."
+    }
+  },
+  "pelabuhan-sunda-kelapa": {
+    "duration": "35–60",
+    "id": {
+      "kind": "Pelabuhan kayu aktif",
+      "hours": "Pilih pagi atau siang dan ikuti pengaturan akses pengunjung di gerbang Pelindo.",
+      "fee": "Gunakan tarif resmi di gerbang untuk akses atau parkir. Bayar perjalanan perahu terpisah bila memesan.",
+      "entrance": "Gerbang publik Pelabuhan Sunda Kelapa di Jalan Maritim",
+      "notice": "Tetap di jalur pengunjung dan beri jarak dari truk, tali tambat dan bongkar muat."
+    },
+    "en": {
+      "kind": "Working harbour with timber ships",
+      "hours": "Choose morning or daylight hours and follow visitor access arrangements at the Pelindo gate.",
+      "fee": "Use the posted gate rates for access or parking. Budget separately for a boat trip if booked.",
+      "entrance": "Public Sunda Kelapa Harbour entrance on Jalan Maritim",
+      "notice": "Stay in visitor areas and clear of trucks, mooring lines and cargo operations."
+    },
+    "source": "https://pelindo.id/operasional?regional=2"
+  },
+  "menara-syahbandar": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Menara pantau pelabuhan",
+      "hours": "Atur singgah pada jam kunjungan Museum Bahari dan tanyakan akses naik di loket.",
+      "fee": "Tanyakan cakupan tiket menara di loket Museum Bahari sebelum membayar.",
+      "entrance": "Halaman Menara Syahbandar di Jalan Pasar Ikan",
+      "notice": "Ikuti batas akses; tangga dan ruang sempit memerlukan perhatian ekstra bila dibuka."
+    },
+    "en": {
+      "kind": "Historic harbour lookout",
+      "hours": "Plan the stop during Maritime Museum visiting hours and ask at the ticket office about tower access.",
+      "fee": "Ask at the Maritime Museum ticket office what admission covers before paying.",
+      "entrance": "Syahbandar Tower courtyard on Jalan Pasar Ikan",
+      "notice": "Follow access limits and take care on narrow stairs and landings when open."
+    },
+    "source": "https://dinaskebudayaan.jakarta.go.id/museum-bahari"
+  },
+  "masjid-luar-batang": {
+    "duration": "25–40",
+    "id": {
+      "kind": "Masjid dan tujuan ziarah",
+      "hours": "Atur singgah di luar salat berjemaah; ikuti petunjuk pengurus untuk akses makam.",
+      "fee": "Ikuti ketentuan sumbangan pengurus bila hendak berdonasi.",
+      "entrance": "Gerbang Masjid Jami Keramat Luar Batang, dicapai lewat gang kampung",
+      "notice": "Kenakan pakaian yang menutup bahu dan kaki; simpan kamera ketika orang berdoa."
+    },
+    "en": {
+      "kind": "Mosque and pilgrimage site",
+      "hours": "Plan around congregational prayers and follow the mosque committee’s instructions for tomb access.",
+      "fee": "Use the committee’s donation arrangements if you wish to contribute.",
+      "entrance": "Masjid Jami Keramat Luar Batang gate, reached on neighbourhood lanes",
+      "notice": "Cover shoulders and legs and put the camera away when people are praying."
+    }
+  },
+  "rumah-si-pitung": {
+    "duration": "35–55",
+    "id": {
+      "kind": "Situs rumah panggung Betawi",
+      "hours": "Pilih kunjungan siang dan gunakan informasi situs untuk jadwal layanan sebelum perjalanan ke Marunda.",
+      "fee": "Bayar tiket sesuai kategori di loket situs; tanyakan apakah kegiatan khusus memiliki biaya sendiri.",
+      "entrance": "Pintu situs di Jalan Kampung Marunda Pulo, Cilincing",
+      "notice": "Perhatikan anak di tangga rumah panggung dan beri jalan bagi pengunjung yang turun."
+    },
+    "en": {
+      "kind": "Betawi stilt-house heritage site",
+      "hours": "Plan a daytime visit and use site information for the visiting schedule before travelling to Marunda.",
+      "fee": "Buy the appropriate admission at the site counter and ask about separate charges for special activities.",
+      "entrance": "Site entrance on Jalan Kampung Marunda Pulo, Cilincing",
+      "notice": "Watch children on the stilt-house stairs and give visitors coming down room to pass."
+    },
+    "source": "https://www.indonesia.travel/id/id/muslim-friendly-travel/attraction/rumah-si-pitung"
+  },
+  "masjid-al-alam-marunda": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Masjid pesisir bersejarah",
+      "hours": "Singgah di luar waktu salat berjemaah dan ikuti arahan pengurus.",
+      "fee": "Gunakan kotak sumbangan resmi jika hendak berdonasi.",
+      "entrance": "Gerbang Masjid Al-Alam di kampung Marunda, dekat Rumah Si Pitung",
+      "notice": "Lepas alas kaki di batas yang ditandai dan jangan memasuki area yang sedang dipakai salat."
+    },
+    "en": {
+      "kind": "Historic coastal mosque",
+      "hours": "Visit outside congregational prayers and follow the mosque committee’s directions.",
+      "fee": "Use the mosque’s official donation box if you wish to contribute.",
+      "entrance": "Al-Alam Mosque gate in Marunda village near Si Pitung House",
+      "notice": "Remove shoes at the marked boundary and avoid areas in use for prayers."
+    }
+  },
+  "vihara-dharma-bhakti": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Kelenteng bersejarah Glodok",
+      "hours": "Datang saat siang dan tanyakan akses ruang altar kepada pengurus.",
+      "fee": "Ikuti petunjuk sumbangan vihara; pembelian dupa terpisah dari kunjungan.",
+      "entrance": "Gerbang Jin De Yuan di Jalan Kemenangan III, Petak Sembilan",
+      "notice": "Jaga jalur pembawa dupa tetap terbuka dan minta izin sebelum memotret altar."
+    },
+    "en": {
+      "kind": "Historic Chinese temple in Glodok",
+      "hours": "Visit during daylight and ask the caretakers about access to the altar rooms.",
+      "fee": "Follow temple guidance for donations. Incense purchases are separate from the visit.",
+      "entrance": "Jin De Yuan gate on Jalan Kemenangan III in Petak Sembilan",
+      "notice": "Keep incense routes clear and ask before photographing altars."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/vihara-dharma-bhakti-menelusuri-jejak-pecinan-jakarta-sejak-1650"
+  },
+  "vihara-toasebio": {
+    "duration": "15–25",
+    "id": {
+      "kind": "Kelenteng dan ruang ibadah",
+      "hours": "Pilih waktu siang di luar kegiatan doa bersama dan ikuti petugas di gerbang.",
+      "fee": "Untuk sumbangan atau perlengkapan sembahyang, ikuti petunjuk pengurus vihara.",
+      "entrance": "Gerbang Vihara Dharma Jaya Toasebio di Jalan Kemenangan III",
+      "notice": "Gang dilalui motor. Gunakan sisi jalan saat berhenti untuk melihat fasad."
+    },
+    "en": {
+      "kind": "Chinese temple and worship space",
+      "hours": "Choose daylight outside group prayers and follow staff directions at the gate.",
+      "fee": "Use the temple’s arrangements for donations or worship supplies.",
+      "entrance": "Vihara Dharma Jaya Toasebio gate on Jalan Kemenangan III",
+      "notice": "Motorcycles use the lane. Stand to one side when stopping to look at the facade."
+    }
+  },
+  "gereja-santa-maria-de-fatima": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Gereja Katolik bergaya rumah Tionghoa",
+      "hours": "Cek jadwal misa paroki dan pilih waktu lain untuk melihat arsitektur.",
+      "fee": "Melihat eksterior dari jalan gratis; untuk tur kelompok, atur akses dengan paroki.",
+      "entrance": "Jalan Kemenangan III No. 47, gerbang Paroki Toasebio",
+      "notice": "Gunakan pakaian sopan dan simpan kamera ketika misa berlangsung."
+    },
+    "en": {
+      "kind": "Catholic church in a Chinese-style house",
+      "hours": "Check the parish’s Mass schedule and choose a separate time for the architecture.",
+      "fee": "The street view is free. Arrange access with the parish for a group visit.",
+      "entrance": "Jalan Kemenangan III No. 47, Toasebio Parish gate",
+      "notice": "Dress respectfully and put the camera away during Mass."
+    },
+    "source": "https://www.kaj.or.id/paroki/dekenat-jakarta-barat-i/paroki-toasebio-st-maria-de-fatima"
+  },
+  "candra-naya": {
+    "duration": "25–40",
+    "id": {
+      "kind": "Rumah keluarga Tionghoa bersejarah",
+      "hours": "Datang pada siang hari dan ikuti jalur pengunjung kompleks menuju halaman.",
+      "fee": "Tanyakan pengelola kompleks tentang akses ruang atau kegiatan khusus sebelum memesan.",
+      "entrance": "Akses pejalan kaki kompleks di Jalan Gajah Mada, ikuti penunjuk Candra Naya",
+      "notice": "Berhenti di halaman dan ikuti batas masuk ruang; fotografi dari jalur pengunjung."
+    },
+    "en": {
+      "kind": "Historic Chinese family residence",
+      "hours": "Visit in daylight and follow the complex’s visitor route to the courtyard.",
+      "fee": "Ask complex management about access to rooms or special programmes before booking.",
+      "entrance": "Complex pedestrian entrance on Jalan Gajah Mada, then follow Candra Naya signs",
+      "notice": "Pause in the courtyard, observe room access limits, and photograph from visitor paths."
+    }
+  },
+  "museum-macan": {
+    "duration": "90–120",
+    "id": {
+      "kind": "Museum seni modern dan kontemporer",
+      "hours": "Selasa–Minggu 10.00–18.00 WIB, masuk terakhir 17.30 WIB.",
+      "fee": "Pilih harga sesuai pameran, kategori tiket dan tanggal pada kalender resmi.",
+      "entrance": "Lobi AKR Tower, Kebon Jeruk; ikuti tanda Museum MACAN ke lantai museum",
+      "notice": "Beberapa karya bersifat interaktif; gunakan instruksi galeri sebelum menyentuh atau memotret."
+    },
+    "en": {
+      "kind": "Modern and contemporary art museum",
+      "hours": "Tuesday–Sunday 10:00–18:00 WIB, last entry at 17:30 WIB.",
+      "fee": "Choose admission for your exhibition, ticket category and date in the official calendar.",
+      "entrance": "AKR Tower lobby in Kebon Jeruk, then follow Museum MACAN signs to the museum level",
+      "notice": "Some works are interactive. Follow gallery instructions before touching or photographing anything."
+    },
+    "source": "https://www.museummacan.org/tickets?lang=en"
+  },
+  "museum-tekstil": {
+    "duration": "60–90",
+    "id": {
+      "kind": "Museum kain dan batik Nusantara",
+      "hours": "Kelas membatik tercatat Selasa–Minggu 09.00–14.00 WIB; cek penawaran sesi dari pengelola sebelum datang.",
+      "fee": "Tarif museum yang dilaporkan pemerintah kota untuk Selasa–Jumat adalah Rp10.000 untuk dewasa WNI, Rp5.000 untuk mahasiswa/pelajar/anak, dan Rp50.000 untuk pengunjung asing. Tanyakan harga lokakarya terpisah.",
+      "entrance": "Gerbang museum di Jalan K.S. Tubun No. 2–4, Petamburan",
+      "notice": "Dahulukan kelas bila sudah punya sesi; galeri dapat dikunjungi sebelum atau sesudahnya."
+    },
+    "en": {
+      "kind": "Indonesian textile and batik museum",
+      "hours": "Batik classes are listed Tuesday–Sunday 09:00–14:00 WIB. Check the operator’s session offering before coming.",
+      "fee": "City reporting lists Tuesday–Friday museum prices of Rp10,000 for Indonesian adults, Rp5,000 for university students, pupils and children, and Rp50,000 for international visitors. Ask about the separate workshop charge.",
+      "entrance": "Museum gate at Jalan K.S. Tubun No. 2–4, Petamburan",
+      "notice": "Prioritise your workshop slot if booked. Tour the galleries before or afterwards."
+    },
+    "source": "https://www.beritajakarta.id/read/153867/9387-pengunjung-nikmati-kelas-membatik-di-museum-tekstil"
+  },
+  "museum-prasasti": {
+    "duration": "45–60",
+    "id": {
+      "kind": "Museum nisan dan memorial terbuka",
+      "hours": "Selasa–Minggu 09.00–15.00 WIB menurut profil Mitra Museum Jakarta.",
+      "fee": "Gunakan tarif kategori pengunjung di loket. Untuk rombongan, tanyakan prosedur kunjungan terlebih dahulu.",
+      "entrance": "Gerbang Jalan Tanah Abang I No. 1, Gambir",
+      "notice": "Tetap di jalur pejalan kaki dan jangan menyentuh atau menginjak nisan."
+    },
+    "en": {
+      "kind": "Open-air museum of gravestones and memorials",
+      "hours": "Tuesday–Sunday 09:00–15:00 WIB according to Mitra Museum Jakarta.",
+      "fee": "Use the posted admission category at the counter. Ask about group procedures before travelling.",
+      "entrance": "Gate at Jalan Tanah Abang I No. 1, Gambir",
+      "notice": "Stay on the paths and avoid touching or stepping on memorial stones."
+    },
+    "source": "https://www.mitramuseumjakarta.id/prasasti"
+  },
+  "museum-nasional": {
+    "duration": "90–150",
+    "id": {
+      "kind": "Museum arkeologi dan etnografi nasional",
+      "hours": "Pilih tanggal melalui layanan tiket museum dan cek sesi galeri serta ImersifA secara terpisah.",
+      "fee": "Pengelola menetapkan tiket dewasa Rp50.000 mulai 1 Januari 2026. Beli tiket museum dahulu jika ingin menambah pemesanan ImersifA.",
+      "entrance": "Jalan Medan Merdeka Barat No. 12, Gambir",
+      "notice": "Prioritaskan dua galeri untuk kunjungan singkat dan simpan waktu khusus untuk sesi imersif."
+    },
+    "en": {
+      "kind": "National archaeology and ethnography museum",
+      "hours": "Choose a date through the museum’s ticket service and check gallery and ImersifA sessions separately.",
+      "fee": "The operator set adult admission at Rp50,000 from 1 January 2026. Buy museum admission before adding an ImersifA booking.",
+      "entrance": "Jalan Medan Merdeka Barat No. 12, Gambir",
+      "notice": "Prioritise two galleries for a short visit and budget separate time for an immersive session."
+    },
+    "source": "https://www.museumnasional.or.id/layanan-blu/",
+    "feeSource": "https://www.antaranews.com/berita/5333350/pengelola-jelaskan-alasan-penaikan-harga-tiket-masuk-museum-nasional"
+  },
+  "monas": {
+    "duration": "60–120",
+    "id": {
+      "kind": "Monumen kemerdekaan dan taman kota",
+      "hours": "Jakarta Tourism mencantumkan tugu 08.00–18.00 WIB; jam taman dan akses pelataran puncak mengikuti jadwal masing-masing.",
+      "fee": "Tarif dewasa umum dalam panduan Jakarta Tourism Rp8.000 untuk museum dan cawan, serta Rp24.000 untuk paket pelataran puncak.",
+      "entrance": "Akses taman Monas yang dibuka; ikuti petunjuk ke loket tugu",
+      "notice": "Tentukan sejak awal apakah akan naik; antrean dan kuota pelataran memengaruhi waktu berkeliling."
+    },
+    "en": {
+      "kind": "Independence monument and city park",
+      "hours": "Jakarta Tourism lists the monument at 08:00–18:00 WIB. The grounds and observation deck have separate schedules.",
+      "fee": "Jakarta Tourism lists Rp8,000 for general adult museum and lower platform admission, and Rp24,000 for the observation deck package.",
+      "entrance": "Open Monas park entrance, then follow signs to the monument ticket office",
+      "notice": "Decide early whether to go up. Queueing and observation-deck quotas affect your time on the grounds."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/monumen-nasional-monas"
+  },
+  "masjid-istiqlal": {
+    "duration": "35–60",
+    "id": {
+      "kind": "Masjid nasional",
+      "hours": "Buka sistem kunjungan resmi untuk waktu tur; pilih jadwal di luar salat berjemaah.",
+      "fee": "Daftarkan kunjungan melalui kanal resmi dan cek ketentuan tur untuk individu atau rombongan.",
+      "entrance": "Pintu pengunjung sesuai arahan petugas, dari Jalan Taman Wijaya Kusuma",
+      "notice": "Kenakan pakaian tertutup, ikuti aturan alas kaki dan utamakan kelancaran ibadah."
+    },
+    "en": {
+      "kind": "National mosque",
+      "hours": "Use the official visit portal for tour times and plan outside congregational prayers.",
+      "fee": "Register through the official portal and check tour arrangements for individuals or groups.",
+      "entrance": "Visitor entrance as directed by staff from Jalan Taman Wijaya Kusuma",
+      "notice": "Dress modestly, follow footwear rules and give worshippers priority."
+    },
+    "source": "https://turis.istiqlal.or.id/"
+  },
+  "katedral-jakarta": {
+    "duration": "25–45",
+    "id": {
+      "kind": "Katedral Katolik Neo-Gotik",
+      "hours": "Cek jadwal paroki dan atur waktu melihat bangunan di luar misa.",
+      "fee": "Halaman dan fasad dapat dilihat saat akses dibuka; periksa ketentuan jika memasukkan museum katedral dalam kunjungan.",
+      "entrance": "Jalan Katedral No. 7B, gerbang halaman katedral",
+      "notice": "Simpan kamera ketika misa dan jangan menghalangi jalur masuk umat."
+    },
+    "en": {
+      "kind": "Gothic Revival Catholic cathedral",
+      "hours": "Check the parish schedule and plan to see the building outside Mass.",
+      "fee": "View the forecourt and frontage during public access. Check separate arrangements if including the cathedral museum.",
+      "entrance": "Jalan Katedral No. 7B, cathedral forecourt gate",
+      "notice": "Put the camera away during Mass and keep worshippers’ entry clear."
+    },
+    "source": "https://katedraljakarta.or.id/paroki"
+  },
+  "lapangan-banteng": {
+    "duration": "35–55",
+    "id": {
+      "kind": "Taman kota dan monumen",
+      "hours": "Jakarta Tourism mencantumkan hari kerja 06.00–20.00 dan akhir pekan 06.00–21.00 WIB.",
+      "fee": "Jalur umum taman dapat dinikmati tanpa tiket; cek ketentuan untuk acara khusus.",
+      "entrance": "Masuk melalui gerbang taman dari jalan di sekeliling Lapangan Banteng",
+      "notice": "Gunakan jalur tepi lapangan saat ada kegiatan olahraga; sisakan ruang di tangga monumen."
+    },
+    "en": {
+      "kind": "City park and monument",
+      "hours": "Jakarta Tourism lists weekdays 06:00–20:00 and weekends 06:00–21:00 WIB.",
+      "fee": "Public park paths can be enjoyed without a ticket. Check event-specific arrangements.",
+      "entrance": "Use an open park gate from the streets around Lapangan Banteng",
+      "notice": "Use the perimeter during sports activities and leave space on the monument steps."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/taman-lapangan-banteng"
+  },
+  "galeri-nasional": {
+    "duration": "60–100",
+    "id": {
+      "kind": "Galeri seni rupa nasional",
+      "hours": "Pilih pameran dan sesi di kanal kunjungan. Ruang pamer temporer mengikuti jadwal programnya.",
+      "fee": "Beli tiket pameran tetap di galeri atau kanal penjualan yang tercantum. Periksa tiket terpisah untuk acara temporer.",
+      "entrance": "Jalan Medan Merdeka Timur, masuk ke halaman Galeri Nasional",
+      "notice": "Catat nama gedung saat memilih pameran dan sisakan waktu berpindah antargedung."
+    },
+    "en": {
+      "kind": "National art gallery",
+      "hours": "Choose an exhibition and session on the visitor page. Temporary shows follow their own programme schedules.",
+      "fee": "Buy permanent-exhibition admission at the gallery or via listed sellers. Check separate admission for temporary events.",
+      "entrance": "Jalan Medan Merdeka Timur entrance to the National Gallery courtyard",
+      "notice": "Note the building name when choosing a show and allow time between buildings."
+    },
+    "source": "https://gni.kemenbud.go.id/kunjungi-kami"
+  },
+  "gedung-kesenian-jakarta": {
+    "duration": "20–30",
+    "id": {
+      "kind": "Gedung pertunjukan neoklasik",
+      "hours": "Lihat fasad pada siang hari; untuk interior, gunakan jam pada tiket pertunjukan.",
+      "fee": "Fasad dapat dilihat dari jalan umum; tiket mengikuti pertunjukan yang dipilih.",
+      "entrance": "Jalan Gedung Kesenian, pintu gedung di dekat Pasar Baru",
+      "notice": "Bedakan waktu buka pintu dan waktu mulai acara saat mengatur kedatangan."
+    },
+    "en": {
+      "kind": "Neoclassical performing arts venue",
+      "hours": "View the exterior in daylight. For interior access, use the time printed on the event ticket.",
+      "fee": "The frontage is visible from the public road. Performance admission depends on the event.",
+      "entrance": "Jalan Gedung Kesenian entrance near Pasar Baru",
+      "notice": "Check both doors-open and performance start times before setting your arrival."
+    },
+    "source": "https://dinaskebudayaan.jakarta.go.id/si-gaya/"
+  },
+  "pasar-baru": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Koridor perdagangan bersejarah",
+      "hours": "Toko mengatur jam masing-masing; siang hingga sore praktis untuk menggabungkan beberapa toko.",
+      "fee": "Berjalan di koridor umum gratis; siapkan anggaran terpisah untuk belanja dan makan.",
+      "entrance": "Gapura selatan Pasar Baru dekat Jalan Pos",
+      "notice": "Saat berhenti melihat etalase, beri ruang untuk kendaraan barang dan pembeli lain."
+    },
+    "en": {
+      "kind": "Historic shopping street",
+      "hours": "Shops set their own hours. Daytime through late afternoon is practical for visiting several.",
+      "fee": "The public street is free to walk. Budget separately for shopping and food.",
+      "entrance": "Southern Pasar Baru gateway near Jalan Pos",
+      "notice": "Keep space for deliveries and other shoppers when stopping at windows."
+    }
+  },
+  "gedung-filatelie": {
+    "duration": "35–60",
+    "id": {
+      "kind": "Bekas gedung pos dan ruang kreatif",
+      "hours": "Cek jadwal Pos Bloc untuk akses gedung dan jam acara yang dipilih.",
+      "fee": "Belanja dan makan dibayar sesuai pesanan; cek tiket terpisah untuk acara khusus.",
+      "entrance": "Pintu Pos Bloc di Jalan Pos, seberang kawasan Pasar Baru",
+      "notice": "Di akhir pekan, datang sebelum acara bila ingin mengamati fasad dan lorong tanpa terburu-buru."
+    },
+    "en": {
+      "kind": "Former post office and creative venue",
+      "hours": "Check the Pos Bloc programme for building access and the hours of your event.",
+      "fee": "Pay for food and shopping separately, and check special-event admission.",
+      "entrance": "Pos Bloc entrance on Jalan Pos near Pasar Baru",
+      "notice": "On weekends, arrive before your event if you want time to see the facade and corridors."
+    }
+  },
+  "dunia-fantasi": {
+    "duration": "180–300",
+    "id": {
+      "kind": "Taman wahana bertema",
+      "hours": "Gunakan tanggal kunjungan pada kalender Dufan; periksa jam wahana yang diprioritaskan.",
+      "fee": "Pilih paket yang mencantumkan Dufan; periksa apakah sudah termasuk gerbang Ancol dan parkir kendaraan.",
+      "entrance": "Gerbang Dufan di dalam Ancol, Jalan Lodan Timur",
+      "notice": "Periksa batas tinggi wahana dan siapkan tempat penyimpanan barang lepas sebelum antre."
+    },
+    "en": {
+      "kind": "Theme and amusement park",
+      "hours": "Select your date in the Dufan calendar and check hours for priority rides.",
+      "fee": "Choose a package that includes Dufan and check whether it covers Ancol gate admission and vehicle parking.",
+      "entrance": "Dufan gate inside Ancol, Jalan Lodan Timur",
+      "notice": "Check ride height limits and arrange storage for loose items before joining queues."
+    },
+    "source": "https://www.ancol.com/"
+  },
+  "seaworld-ancol": {
+    "duration": "75–120",
+    "id": {
+      "kind": "Akuarium dan terowongan bawah air",
+      "hours": "Gunakan kalender Sea World untuk jam pada hari kunjungan; lihat jadwal pemberian pakan jika ingin menontonnya.",
+      "fee": "Cek tiket Sea World dan cakupan gerbang Ancol. Pilih paket gabungan hanya bila memasukkan atraksi lain.",
+      "entrance": "Pintu Sea World di dalam kompleks Ancol",
+      "notice": "Hindari lampu kilat dan jangan mengetuk kaca tangki."
+    },
+    "en": {
+      "kind": "Aquarium and underwater tunnel",
+      "hours": "Use Sea World’s calendar for your date and check feeding times if you want to watch.",
+      "fee": "Check Sea World admission and Ancol gate coverage. Choose a bundle if you intend to visit another attraction.",
+      "entrance": "Sea World entrance inside the Ancol complex",
+      "notice": "Avoid flash and do not tap the tank glass."
+    },
+    "source": "https://www.ancol.com/"
+  },
+  "museum-joang-45": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Museum perjuangan kemerdekaan",
+      "hours": "Selasa–Minggu 09.00–15.00 WIB; tutup Senin menurut Jakarta Tourism.",
+      "fee": "Pilih kategori pengunjung di loket; tanyakan akses program rombongan sebelum datang.",
+      "entrance": "Jalan Menteng Raya No. 31, Kebon Sirih",
+      "notice": "Mulai dari kronologi gedung agar kendaraan dan arsip di ruang berikutnya lebih mudah dipahami."
+    },
+    "en": {
+      "kind": "Independence movement museum",
+      "hours": "Tuesday–Sunday 09:00–15:00 WIB. Closed Monday according to Jakarta Tourism.",
+      "fee": "Choose the relevant visitor category at the counter and ask ahead about group programmes.",
+      "entrance": "Jalan Menteng Raya No. 31, Kebon Sirih",
+      "notice": "Start with the building timeline so the vehicles and records in later galleries are easier to place."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/gedung-joeang-45"
+  },
+  "museum-perumusan-naskah-proklamasi": {
+    "duration": "35–60",
+    "id": {
+      "kind": "Museum rumah perumusan proklamasi",
+      "hours": "Gunakan informasi kunjungan dari Indonesian Heritage Agency sebelum menuju Jalan Imam Bonjol.",
+      "fee": "Gunakan tarif museum yang sesuai dengan kategori pengunjung atau layanan rombongan.",
+      "entrance": "Pintu museum di Jalan Imam Bonjol No. 1, Menteng",
+      "notice": "Ikuti urutan ruang perumusan sebelum melihat bagian pengetikan; hormati pembatas koleksi."
+    },
+    "en": {
+      "kind": "Museum house where the proclamation was drafted",
+      "hours": "Use the Indonesian Heritage Agency’s visitor information before heading to Jalan Imam Bonjol.",
+      "fee": "Check the museum rate for your visitor category or group service.",
+      "entrance": "Museum entrance at Jalan Imam Bonjol No. 1, Menteng",
+      "notice": "Follow the drafting rooms before the typing area and respect collection barriers."
+    },
+    "source": "https://iha.kemenbud.go.id/portfolio/museum-perumusan-naskah-proklamasi/"
+  },
+  "taman-menteng": {
+    "duration": "25–45",
+    "id": {
+      "kind": "Taman kota dan lapangan olahraga",
+      "hours": "Gunakan akses taman yang dibuka; pagi atau sore cocok untuk berkeliling di luar jam terik.",
+      "fee": "Berjalan di jalur umum taman tidak memerlukan tiket.",
+      "entrance": "Akses taman dari Jalan H.O.S. Cokroaminoto",
+      "notice": "Amati bangunan kaca dan lapangan dari jalur luar agar permainan tetap berlangsung."
+    },
+    "en": {
+      "kind": "City park and sports courts",
+      "hours": "Use an open park entrance. Morning or late afternoon is a comfortable time for walking.",
+      "fee": "No ticket is needed to walk on the public park paths.",
+      "entrance": "Park entrance from Jalan H.O.S. Cokroaminoto",
+      "notice": "View the glass structures and courts from the paths so games can continue."
+    },
+    "source": "https://www.jakarta.go.id/taman-kota"
+  },
+  "taman-suropati": {
+    "duration": "25–45",
+    "id": {
+      "kind": "Taman kota dengan patung ASEAN",
+      "hours": "Pilih pagi atau sore dan ikuti pengaturan akses yang terpasang di taman.",
+      "fee": "Tidak perlu tiket untuk berjalan di jalur taman publik.",
+      "entrance": "Masuk dari sisi Jalan Diponegoro atau sisi yang menghadap Jalan Imam Bonjol",
+      "notice": "Gunakan jalur di antara patung dan hindari menginjak tanaman untuk memperoleh sudut foto."
+    },
+    "en": {
+      "kind": "City park with ASEAN sculpture",
+      "hours": "Choose morning or late afternoon and follow any posted park access arrangements.",
+      "fee": "No ticket is needed to walk the public park paths.",
+      "entrance": "Enter from Jalan Diponegoro or the side facing Jalan Imam Bonjol",
+      "notice": "Use the paths between sculptures and avoid stepping onto planted areas for photos."
+    },
+    "source": "https://www.jakarta.go.id/taman-kota"
+  },
+  "museum-sumpah-pemuda": {
+    "duration": "45–70",
+    "id": {
+      "kind": "Museum Kongres Pemuda 1928",
+      "hours": "Selasa–Kamis dan Sabtu–Minggu 08.00–16.00 WIB; Jumat 08.00–16.30 WIB. Tutup Senin dan hari libur besar.",
+      "fee": "Tarif yang dipublikasikan museum Rp5.000 dewasa di atas 12 tahun, Rp3.000 anak usia 3–12, dan Rp25.000 pengunjung asing.",
+      "entrance": "Jalan Kramat Raya No. 106, Senen",
+      "notice": "Cari rambu Kramat 106 sebelum turun; gunakan penyeberangan resmi di ruas yang ramai."
+    },
+    "en": {
+      "kind": "Museum of the 1928 Youth Congress",
+      "hours": "Tuesday–Thursday and Saturday–Sunday 08:00–16:00 WIB. Friday 08:00–16:30 WIB. Closed Mondays and major holidays.",
+      "fee": "The museum lists Rp5,000 for visitors over 12, Rp3,000 for children aged 3–12, and Rp25,000 for international visitors.",
+      "entrance": "Jalan Kramat Raya No. 106, Senen",
+      "notice": "Look for the Kramat 106 sign before getting out and use a marked crossing on this busy road."
+    },
+    "source": "https://muspada.kemenbud.go.id/kunjungan-tiket/"
+  },
+  "taman-ismail-marzuki": {
+    "duration": "45–90",
+    "id": {
+      "kind": "Pusat seni, pertunjukan dan ruang baca",
+      "hours": "Jakarta Tourism mencantumkan kompleks 08.00–22.00 WIB setiap hari. Gedung dan program memakai jam masing-masing.",
+      "fee": "Cek biaya pada acara yang dipilih; kunjungan pelataran dan pertunjukan memiliki pengaturan akses tersendiri.",
+      "entrance": "Pintu utama kompleks di Jalan Cikini Raya",
+      "notice": "Simpan nama gedung di tiket untuk menghindari perpindahan yang tidak perlu saat mendekati waktu acara."
+    },
+    "en": {
+      "kind": "Arts, performance and reading complex",
+      "hours": "Jakarta Tourism lists 08:00–22:00 WIB daily for the complex. Individual buildings and programmes set their own hours.",
+      "fee": "Check the price for your event. Courtyard access and performance admission are arranged separately.",
+      "entrance": "Main complex entrance on Jalan Cikini Raya",
+      "notice": "Keep the building name on your ticket handy to avoid a detour close to showtime."
+    },
+    "source": "https://enjoy.jakarta.go.id/article/taman-ismail-marzuki-pusat-seni-budaya-dan-kreativitas"
+  },
+  "perpustakaan-nasional": {
+    "duration": "45–90",
+    "id": {
+      "kind": "Perpustakaan nasional dan ruang baca",
+      "hours": "Senin–Jumat 08.00–19.00, Sabtu–Minggu 09.00–15.30 WIB menurut Perpusnas.",
+      "fee": "Untuk layanan koleksi, lihat ketentuan keanggotaan; tanyakan biaya untuk layanan khusus yang diperlukan.",
+      "entrance": "Gerbang Perpusnas di Jalan Medan Merdeka Selatan",
+      "notice": "Siapkan identitas dan gunakan loker sesuai petunjuk sebelum masuk ruang baca."
+    },
+    "en": {
+      "kind": "National library and reading rooms",
+      "hours": "Monday–Friday 08:00–19:00 and Saturday–Sunday 09:00–15:30 WIB according to the National Library.",
+      "fee": "For collection use, see membership requirements and ask about charges for any special services you need.",
+      "entrance": "National Library gate on Jalan Medan Merdeka Selatan",
+      "notice": "Have ID ready and follow locker instructions before entering the reading rooms."
+    },
+    "source": "https://www.perpusnas.go.id/"
+  },
+  "taman-fatahillah": {
+    "duration": "25–45",
+    "id": {
+      "kind": "Alun-alun Kota Tua",
+      "hours": "Ruang publik 24 jam; museum di tepi alun-alun memakai jadwal sendiri.",
+      "fee": "Alun-alun gratis. Tiket museum dan sewa sepeda dibayar terpisah.",
+      "entrance": "Masuk dari arah Jalan Pintu Besar Utara atau Jalan Pos Kota",
+      "notice": "Beri ruang untuk pengendara sepeda dan gunakan sisi alun-alun untuk bertemu."
+    },
+    "en": {
+      "kind": "Old Town public square",
+      "hours": "Public square open 24 hours. Museums around it have separate schedules.",
+      "fee": "The square is free. Museum admission and bicycle hire are separate.",
+      "entrance": "Approach from Jalan Pintu Besar Utara or Jalan Pos Kota",
+      "notice": "Give cyclists room and pick a meeting point at the edge of the square."
+    }
+  },
+  "museum-sejarah-jakarta": {
+    "duration": "60–90",
+    "id": {
+      "kind": "Museum sejarah di bekas balai kota",
+      "hours": "Selasa–Jumat 09.00–15.00, Sabtu–Minggu 09.00–20.00 WIB; tutup Senin.",
+      "fee": "Panduan pariwisata mencantumkan dewasa WNI Rp15.000, pelajar/mahasiswa WNI Rp5.000, dan WNA Rp50.000.",
+      "entrance": "Pintu museum di sisi selatan Taman Fatahillah",
+      "notice": "Mulai dengan ruang sejarah kota dan pilih bagian lanjutan sesuai waktu serta akses yang dibuka."
+    },
+    "en": {
+      "kind": "History museum in the former city hall",
+      "hours": "Tuesday–Friday 09:00–15:00 and Saturday–Sunday 09:00–20:00 WIB. Closed Monday.",
+      "fee": "The tourism guide lists Rp15,000 for Indonesian adults, Rp5,000 for Indonesian school or university students, and Rp50,000 for international visitors.",
+      "entrance": "Museum entrance on the south side of Fatahillah Square",
+      "notice": "Start with the city history galleries and choose further rooms according to your time and open access."
+    }
+  },
+  "museum-seni-rupa-dan-keramik": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Museum seni rupa dan keramik",
+      "hours": "Cek jadwal yang dicantumkan profil museum dan kegiatan galeri untuk tanggal kunjungan.",
+      "fee": "Beli tiket museum ini sesuai kategori pengunjung di loket sendiri.",
+      "entrance": "Jalan Pos Kota No. 2, sisi timur Taman Fatahillah",
+      "notice": "Lihat aturan foto dan jaga jarak dari vitrin keramik."
+    },
+    "en": {
+      "kind": "Fine arts and ceramics museum",
+      "hours": "Check the museum profile and gallery programme for your visit date.",
+      "fee": "Purchase the ticket for this museum and your visitor category at its counter.",
+      "entrance": "Jalan Pos Kota No. 2, east side of Fatahillah Square",
+      "notice": "Read photography rules and keep clear of ceramics display cases."
+    }
+  },
+  "museum-bank-indonesia": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Museum sejarah mata uang dan bank sentral",
+      "hours": "Bank Indonesia mencantumkan sesi 08.00–10.00, 10.00–12.00 dan 13.00–15.00 WIB; gunakan layanan kunjungan BI untuk memilih sesi.",
+      "fee": "Cek tarif dan kelayakan kategori pengunjung di halaman kunjungan BI.",
+      "entrance": "Jalan Pintu Besar Utara No. 3",
+      "notice": "Loketnya terpisah dari Museum Mandiri; pastikan nama pada papan pintu masuk."
+    },
+    "en": {
+      "kind": "Museum of currency and central banking",
+      "hours": "Bank Indonesia lists sessions at 08:00–10:00, 10:00–12:00 and 13:00–15:00 WIB. Use its visitor service to pick a session.",
+      "fee": "Check admission and eligibility for visitor categories on the BI visit page.",
+      "entrance": "Jalan Pintu Besar Utara No. 3",
+      "notice": "This museum has its own entrance, so check the museum name on the sign."
+    },
+    "source": "https://www.bi.go.id/id/layanan/kunjungan-bi/default.aspx"
+  },
+  "museum-bank-mandiri": {
+    "duration": "45–75",
+    "id": {
+      "kind": "Museum perbankan di bekas kantor NHM",
+      "hours": "Gunakan kanal resmi Museum Mandiri untuk jadwal sebelum menyeberang dari Museum Bank Indonesia.",
+      "fee": "Beli tiket Museum Mandiri di loketnya; cek ketentuan rombongan menjelang kunjungan.",
+      "entrance": "Jalan Lapangan Stasiun No. 1",
+      "notice": "Luangkan waktu untuk ruang bank utama; jaga jarak dari perangkat lama dan dokumen pajangan."
+    },
+    "en": {
+      "kind": "Banking museum in the former NHM building",
+      "hours": "Check Museum Mandiri’s official schedule before crossing from Bank Indonesia Museum.",
+      "fee": "Buy Museum Mandiri admission at its counter and check group arrangements ahead.",
+      "entrance": "Jalan Lapangan Stasiun No. 1",
+      "notice": "Allow time for the main banking hall and keep clear of historic equipment and displayed records."
+    }
+  },
+  "kawasan-kali-besar": {
+    "duration": "30–50",
+    "id": {
+      "kind": "Koridor kanal bersejarah",
+      "hours": "Datang pada siang hari untuk melihat fasad dan jalur tepi kanal.",
+      "fee": "Berjalan di trotoar umum gratis; tiket atau pesanan berlaku di tempat terpisah yang dikunjungi.",
+      "entrance": "Akses kanal dari Taman Fatahillah melalui jalan ke Kali Besar",
+      "notice": "Gunakan penyeberangan resmi untuk pindah sisi dan hindari batas tepi air."
+    },
+    "en": {
+      "kind": "Historic canal corridor",
+      "hours": "Visit in daylight to see the frontage and canalside paths.",
+      "fee": "The public pavement is free to walk. Separate venues may have their own admission or orders.",
+      "entrance": "Canal access from Fatahillah Square via the approach to Kali Besar",
+      "notice": "Use a marked crossing to switch banks and stay clear of the water’s edge."
+    }
+  },
+  "stasiun-jakarta-kota": {
+    "duration": "20–35",
+    "id": {
+      "kind": "Stasiun kereta dan bangunan bersejarah",
+      "hours": "Jadwal KRL mengikuti layanan harian Commuter Line; cek perjalanan pulang sebelum masuk peron.",
+      "fee": "Siapkan tarif KRL dan media pembayaran yang diterima untuk masuk peron.",
+      "entrance": "Pintu hall Stasiun Jakarta Kota di Jalan Stasiun Kota",
+      "notice": "Foto bagian hall dari luar arus penumpang dan jangan berhenti di gerbang tiket."
+    },
+    "en": {
+      "kind": "Rail station and historic building",
+      "hours": "KRL hours follow the Commuter Line timetable. Check your return train before entering the platform area.",
+      "fee": "Have the KRL fare and an accepted payment method ready for platform access.",
+      "entrance": "Jakarta Kota Station hall entrance on Jalan Stasiun Kota",
+      "notice": "Photograph the hall from outside passenger flows and keep the fare gates clear."
+    },
+    "source": "https://commuterline.id/"
+  },
+  "museum-bahari": {
+    "duration": "60–90",
+    "id": {
+      "kind": "Museum maritim di bekas gudang",
+      "hours": "Cek profil Museum Bahari untuk jadwal kunjungan dan pengumuman penutupan ruang.",
+      "fee": "Gunakan loket Museum Bahari untuk kategori tiket dan tanyakan akses menara.",
+      "entrance": "Jalan Pasar Ikan No. 1, Penjaringan",
+      "notice": "Pilih rute yang dibuka antargudang dan bedakan dengan area pelabuhan aktif."
+    },
+    "en": {
+      "kind": "Maritime museum in former warehouses",
+      "hours": "Check the Maritime Museum profile for visitor hours and gallery closure announcements.",
+      "fee": "Use the Maritime Museum counter for ticket categories and ask about tower access.",
+      "entrance": "Jalan Pasar Ikan No. 1, Penjaringan",
+      "notice": "Follow the open routes between warehouses and note where the working port begins."
+    },
+    "source": "https://dinaskebudayaan.jakarta.go.id/museum-bahari"
+  }
+}

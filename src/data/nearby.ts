@@ -1,3 +1,4 @@
+import { visitorProfile } from './nearby-visitor';
 import { nearbyGoogleRating, nearbyPlaceId } from './nearby-google';
 import editorial from './nearby-editorial.json';
 import { managementFor } from './nearby-management';
@@ -119,6 +120,7 @@ export function destination(slug: string, locale: Locale) {
   return {
     label,
     location,
+    profile: visitorProfile(key, area, locale),
     map: maps(query, placeId),
     directions: `https://www.google.com/maps/dir/?api=1&origin=Museum+Wayang%2C+Jakarta&destination=${encodeURIComponent(query)}${placeId ? `&destination_place_id=${encodeURIComponent(placeId)}` : ''}&travelmode=${area === 'kota-tua' || area === 'glodok' ? 'walking' : 'transit'}`,
     access: access[place?.slug ?? oldKey]?.[lang],

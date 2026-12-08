@@ -1444,7 +1444,7 @@ export const topicsEn: Record<string, TopicContent> = {
     faq: [
       { q: 'How far is the walk?', a: 'Very close, a few minutes from the museum door to the square.' }
     ],
-    related: [harborRouteSlug, 'museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-setengah-hari-kota-tua'],
+    related: [harborRouteSlug, 'museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-sehari-di-kota-tua'],
     sources: museumSourcesEn
   },
   'itinerary-sehari-di-kota-tua': {
