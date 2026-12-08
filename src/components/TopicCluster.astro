@@ -7,7 +7,7 @@ const order: TopicGroup[] = ['visit', 'culture', 'nearby', 'food', 'route'];
 const labelsEn: Record<TopicGroup, string> = {
   visit: 'Visiting & practical info',
   culture: 'Wayang, history & collection',
-  nearby: 'Kota Tua museums & historic buildings',
+  nearby: 'Places to visit around Wayang Museum',
   food: 'Food & breaks nearby',
   route: 'Kota Tua routes & itineraries'
 };
@@ -25,8 +25,8 @@ const groups = order.map(g => ({
   <h2>{locale === 'id' ? 'Panduan lengkap Museum Wayang & Kota Tua' : 'Complete guides to Wayang Museum & Kota Tua'}</h2>
   <div class="cluster-grid">
     {groups.map(group => (
-      <div class="cluster-group">
-        <h3>{group.label}</h3>
+      <div class="cluster-group" id={group.key === 'nearby' ? 'sekitar' : undefined}>
+        <h3>{group.key === 'nearby' && locale === 'id' ? 'Tempat wisata di sekitar Museum Wayang' : group.label}</h3>
         <ul>{group.items.map(t => (
           <li><a href={locale === 'id' ? `/${t.slug}/` : `/en/${t.slug}/`}>{t.h1}</a></li>
         ))}</ul>

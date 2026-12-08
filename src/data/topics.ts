@@ -1,3 +1,5 @@
+import { nearbyTranslations } from './nearby-translations';
+import { nearbyTopics } from './nearby';
 import { sources } from './site';
 
 export type TopicGroup = 'visit' | 'culture' | 'nearby' | 'food' | 'route';
@@ -44,6 +46,7 @@ export const GROUP_LABELS_ID: Record<TopicGroup, string> = {
 };
 
 export const topicsId: Record<string, TopicContent> = {
+  ...nearbyTopics('id'),
   // ───────────────────────── A. Kunjungan & informasi praktis ─────────────────────────
   'jam-buka-museum-wayang': {
     slug: 'jam-buka-museum-wayang', group: 'visit',
@@ -732,7 +735,7 @@ export const topicsId: Record<string, TopicContent> = {
     sections: [
       { id: 'bangunan', heading: 'Bekas bank sentral', paragraphs: [
         'Museum Bank Indonesia berada di gedung bekas De Javasche Bank, salah satu arsitektur kolonial penting di Kali Besar.',
-        'Lokasinya agak ke arah barat dari Taman Fatahillah,仍可 dijangkau jalan kaki.' ] },
+        'Lokasinya agak ke arah barat dari Taman Fatahillah,masih dapat dijangkau jalan kaki.' ] },
       { id: 'rute', heading: 'Rute dari Museum Wayang', bullets: [
         'Jalan kaki sekitar 10–15 menit melalui Kali Besar (perkiraan, bukan jaminan).',
         'Dapat dikombinasikan dengan Museum Bank Mandiri di seberangnya.',
@@ -1084,7 +1087,7 @@ export const topicsId: Record<string, TopicContent> = {
     updated: '29 Oktober 2026',
     sections: [
       { id: 'hemat', heading: 'Cara hemat', bullets: [
-        'Naik KRL/TransJakarta而非 kendaraan pribadi (hemat parkir).',
+        'Naik KRL atau TransJakarta sebagai pengganti kendaraan pribadi (hemat parkir).',
         'Nikmati Taman Fatahillah dan jalan kaki gratis.',
         'Cek kategori tiket museum; anak/mahasiswa lebih murah.'
       ]},
@@ -1153,6 +1156,8 @@ export const topicsId: Record<string, TopicContent> = {
 
 // ───────────────────────── English subset (auxiliary) ─────────────────────────
 export const topicsEn: Record<string, TopicContent> = {
+  ...nearbyTopics('en'),
+  ...nearbyTranslations,
   'jam-buka-museum-wayang': {
     slug: 'jam-buka-museum-wayang', group: 'visit',
     title: 'Wayang Museum Opening Hours (2026): Closed on Mondays',
