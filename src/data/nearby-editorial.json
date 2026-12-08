@@ -1,0 +1,562 @@
+{
+  "jembatan-kota-intan": {
+    "id": {
+      "history": "Jembatan angkat ini menghubungkan kedua sisi Kali Besar sekaligus memberi ruang bagi lalu lintas perahu pada masa Batavia.",
+      "walk": "Mulai di Toko Merah, ikuti tepian barat ke utara, lalu berhenti di trotoar sebelum bentang jembatan.",
+      "photo": "Ambil sudut menyerong dari tepi kanal agar rantai, rangka merah dan air terlihat sekaligus.",
+      "question": "Perlu menyeberangi jembatan?",
+      "answer": "Tidak. Mekanisme angkat dapat dilihat dari tepian kanal."
+    },
+    "en": {
+      "history": "This drawbridge connected the banks of Kali Besar while allowing boats through the waterway in colonial Batavia.",
+      "walk": "Start at Toko Merah, follow the west bank north, and stop on the pavement before the span.",
+      "photo": "Shoot diagonally from the canal bank to put the lifting chains, red frame and water in one view.",
+      "question": "Do I need to cross the bridge?",
+      "answer": "No. The lifting mechanism is visible from the canal bank."
+    }
+  },
+  "toko-merah": {
+    "id": {
+      "history": "Rumah abad ke-18 ini berdiri di tepian Kali Besar, jalur dagang Batavia. Skala pintu dan jendela memperlihatkan karakter rumah saudagar.",
+      "walk": "Dari Taman Fatahillah, jalan ke kanal dan tuju Jalan Kali Besar Barat No. 11. Lanjutkan ke utara menuju Jembatan Kota Intan.",
+      "photo": "Lihat dari tepi seberang untuk satu gambar penuh, lalu dekati fasad untuk detail bata.",
+      "question": "Bisa melihat bagian dalam?",
+      "answer": "Rode Winkel melayani tamu di sebagian gedung. Sisihkan waktu untuk memesan dan duduk."
+    },
+    "en": {
+      "history": "This 18th-century house stands along Batavia’s trading canal. Its tall doors and windows show the scale of a merchant’s residence.",
+      "walk": "Walk from Fatahillah Square to the canal and head to Jalan Kali Besar Barat No. 11. Continue north toward Kota Intan Bridge.",
+      "photo": "Use the opposite bank for the full frontage, then move closer for brick details.",
+      "question": "Can I see inside?",
+      "answer": "Rode Winkel serves guests in part of the building. Allow time to order and sit down."
+    }
+  },
+  "gereja-sion": {
+    "id": {
+      "history": "Gereja dari akhir abad ke-17 ini berkaitan dengan jemaat berbahasa Portugis di Batavia. Bentuk luarnya sederhana dibandingkan skala ruang ibadah di dalam.",
+      "walk": "Dari Stasiun Jakarta Kota, ikuti arah Jalan Pangeran Jayakarta dan gunakan penyeberangan sebelum menuju gerbang gereja.",
+      "photo": "Ambil tampak depan dari area yang terbuka bagi pengunjung. Minta izin sebelum memotret interior.",
+      "question": "Kapan sebaiknya melihat bagian dalam?",
+      "answer": "Pilih waktu di luar kebaktian dan ikuti arahan petugas gereja."
+    },
+    "en": {
+      "history": "This late 17th-century church is associated with Batavia’s Portuguese-speaking congregation. Its restrained exterior contrasts with the scale of the worship space within.",
+      "walk": "From Jakarta Kota Station follow Jalan Pangeran Jayakarta and use a marked crossing before heading to the church gate.",
+      "photo": "Frame the frontage from the visitor area. Ask permission before photographing inside.",
+      "question": "When should I try to see the interior?",
+      "answer": "Choose a time outside services and follow the church staff’s guidance."
+    }
+  },
+  "cafe-batavia": {
+    "id": {
+      "history": "Bangunan di tepi alun-alun memakai bukaan tinggi dan beranda yang memberi pandangan ke bekas pusat pemerintahan Batavia.",
+      "walk": "Keluar dari Museum Wayang ke sisi alun-alun, lalu berjalan menuju sudut tempat kafe berada. Kembali ke lapangan untuk melanjutkan rute museum.",
+      "photo": "Foto fasad dari alun-alun. Dari dalam, pilih sudut jendela tanpa memasukkan tamu lain ke foto.",
+      "question": "Perlu memesan meja terlebih dahulu?",
+      "answer": "Untuk rombongan atau meja berjendela, hubungi kafe sebelum berangkat."
+    },
+    "en": {
+      "history": "The building has tall openings and a veranda overlooking Batavia’s former civic centre.",
+      "walk": "Step out of the Wayang Museum onto the square and walk toward the café’s corner. Return to the square to continue the museum circuit.",
+      "photo": "Photograph the frontage from the square. Inside, use a window angle that keeps other diners out of the frame.",
+      "question": "Should I reserve a table?",
+      "answer": "For a group or a window table, contact the café before you go."
+    }
+  },
+  "kota-pos": {
+    "id": {
+      "history": "Kantor pos di sisi utara alun-alun melengkapi bekas balai kota dan gedung pengadilan. Ketiga fasad menunjukkan fungsi berbeda di pusat Batavia.",
+      "walk": "Seberangi lapangan dari sisi Museum Wayang, lalu ikuti sisi utara alun-alun tanpa mengganggu pintu masuk.",
+      "photo": "Mundur ke tengah lapangan agar garis atap dan seluruh bentang fasad terlihat.",
+      "question": "Apakah ini Pos Bloc?",
+      "answer": "Gedung ini berada di Taman Fatahillah. Pos Bloc berada di Gedung Filateli dekat Pasar Baru."
+    },
+    "en": {
+      "history": "The post office on the north side of the square complements the former town hall and courthouse. Their frontages reflect different civic functions.",
+      "walk": "Cross the square from the Wayang Museum side, then follow its northern edge and keep the entrance clear.",
+      "photo": "Step back toward the middle of the square to include the roofline and full frontage.",
+      "question": "Is this Pos Bloc?",
+      "answer": "This building is on Fatahillah Square. Pos Bloc occupies the Filateli building near Pasar Baru."
+    }
+  },
+  "pelabuhan-sunda-kelapa": {
+    "id": {
+      "history": "Sunda Kelapa sudah menjadi pelabuhan sebelum masa Batavia. Kapal kayu dan bongkar muat menunjukkan fungsi perdagangan yang bertahan.",
+      "walk": "Dari Kota Tua, lanjutkan ke pintu publik pelabuhan. Gunakan kendaraan selepas Jembatan Kota Intan jika ingin menghemat waktu berjalan.",
+      "photo": "Dari area yang dibuka, arahkan kamera sejajar dermaga untuk menangkap deretan haluan. Jauhi jalur truk dan tali tambat.",
+      "question": "Bolehkah naik ke kapal untuk foto?",
+      "answer": "Tetap di area pengunjung dan minta izin awak jika ingin mendekati kapal."
+    },
+    "en": {
+      "history": "Sunda Kelapa was a port before Batavia. Wooden vessels and cargo handling show that its trading role continues.",
+      "walk": "From Kota Tua, head to the public port entrance. Take a ride after Kota Intan Bridge if you want to shorten the walk.",
+      "photo": "From a permitted area, shoot along the quay to line up the bows. Stay clear of truck lanes and mooring lines.",
+      "question": "Can I board a vessel for a photo?",
+      "answer": "Stay in the visitor area and ask the crew before approaching a vessel."
+    }
+  },
+  "menara-syahbandar": {
+    "id": {
+      "history": "Menara pengawas pelabuhan ini terkait pengaturan kapal yang masuk ke Batavia. Letaknya dekat muara dan gudang lama.",
+      "walk": "Tuju Jalan Pasar Ikan. Berhenti di menara sebelum berjalan ke Museum Bahari, lalu lanjutkan ke pelabuhan bila waktunya cukup.",
+      "photo": "Dari halaman yang dibuka, foto tegak untuk menangkap seluruh menara. Perhatikan posisinya terhadap muara.",
+      "question": "Apa bedanya menara dan Museum Bahari?",
+      "answer": "Menara adalah pos pengawasan kapal. Museum Bahari menempati bekas gudang dan menampilkan koleksi maritim."
+    },
+    "en": {
+      "history": "This harbour watchtower helped oversee ships entering Batavia. It stands close to the river mouth and former warehouses.",
+      "walk": "Head to Jalan Pasar Ikan. Stop at the tower before walking to the Maritime Museum, then continue to the port if time permits.",
+      "photo": "Take a vertical frame from the open courtyard and look at how the tower sits in relation to the river mouth.",
+      "question": "How does the tower differ from the Maritime Museum?",
+      "answer": "The tower was a lookout. The museum occupies former warehouses and displays maritime collections."
+    }
+  },
+  "masjid-luar-batang": {
+    "id": {
+      "history": "Masjid dan makam Habib Husein bin Abu Bakar Alaydrus membentuk tujuan ibadah dan ziarah di kampung pelabuhan.",
+      "walk": "Atur titik turun di jalan utama Luar Batang, lalu ikuti gang pejalan kaki menuju masjid.",
+      "photo": "Pilih tampak luar dari ruang publik dan simpan kamera di area makam saat ada peziarah.",
+      "question": "Bisakah datang sewaktu salat?",
+      "answer": "Untuk melihat bangunan, pilih waktu di luar salat berjemaah. Ikuti aturan pakaian dan akses setempat."
+    },
+    "en": {
+      "history": "The mosque and tomb of Habib Husein bin Abu Bakar Alaydrus form a place of worship and pilgrimage in the harbour neighbourhood.",
+      "walk": "Set your drop-off on a main road in Luar Batang, then follow the neighbourhood lanes to the mosque.",
+      "photo": "Use a public exterior viewpoint. Put the camera away near the tomb when pilgrims are present.",
+      "question": "Can I visit during prayers?",
+      "answer": "To see the building, choose a time outside congregational prayers. Follow local dress and access rules."
+    }
+  },
+  "rumah-si-pitung": {
+    "id": {
+      "history": "Rumah panggung ini memperlihatkan cara hunian Betawi pesisir mengangkat ruang tinggal di atas tanah. Kisah Si Pitung memberi konteks budaya untuk koleksinya.",
+      "walk": "Di Marunda, mulai dari halaman rumah dan lanjutkan berjalan ke Masjid Al-Alam. Susun titik jemput pulang sebelum memasuki gang.",
+      "photo": "Bingkai dari sudut halaman agar tangga, tiang dan kolong terlihat dalam satu gambar.",
+      "question": "Cocok digabung dengan Sunda Kelapa dalam satu jalan kaki?",
+      "answer": "Marunda memerlukan perjalanan kendaraan tersendiri. Gabungkan rumah dengan masjid yang berada di kampung yang sama."
+    },
+    "en": {
+      "history": "This stilt house shows how coastal Betawi homes raise living space above ground. The story of Si Pitung provides cultural context for the exhibits.",
+      "walk": "In Marunda, start at the house grounds and walk on to Al-Alam Mosque. Set your return pickup before entering the lanes.",
+      "photo": "Frame it from a corner of the grounds to show the stair, posts and space beneath the house.",
+      "question": "Can I walk here from Sunda Kelapa as part of one outing?",
+      "answer": "Plan a separate vehicle transfer to Marunda. Pair the house with the mosque in the same neighbourhood."
+    }
+  },
+  "masjid-al-alam-marunda": {
+    "id": {
+      "history": "Masjid lama di kampung pesisir ini dikenal sebagai Masjid Si Pitung. Atap bertingkatnya memberi titik pembanding dengan rumah panggung di dekatnya.",
+      "walk": "Mulai dari Rumah Si Pitung, ikuti gang kampung ke masjid, lalu kembali ke jalan utama untuk dijemput.",
+      "photo": "Lihat susunan atap dari luar halaman. Utamakan ruang bagi jamaah di dekat gerbang.",
+      "question": "Apa yang perlu disiapkan untuk berkunjung?",
+      "answer": "Kenakan pakaian sopan dan atur kunjungan di luar salat berjemaah."
+    },
+    "en": {
+      "history": "This old coastal mosque is also known as Masjid Si Pitung. Its tiered roof provides a contrast with the nearby stilt house.",
+      "walk": "Start at Si Pitung House, follow the local lanes to the mosque, and return to the main road for pickup.",
+      "photo": "Study the roof tiers from outside the grounds and leave space for worshippers near the gate.",
+      "question": "How should I prepare for a visit?",
+      "answer": "Dress modestly and plan to visit outside group prayers."
+    }
+  },
+  "vihara-dharma-bhakti": {
+    "id": {
+      "history": "Jin De Yuan merupakan salah satu kelenteng tertua di Jakarta. Halaman, pintu dan altar memperlihatkan fungsi ibadah di tengah Petak Sembilan.",
+      "walk": "Dari Jalan Pancoran, berjalan ke Jalan Kemenangan III. Sisihkan waktu untuk pasar sebelum melanjutkan ke Toasebio.",
+      "photo": "Ambil foto garis atap dari area yang terbuka, jauh dari jalur orang membawa dupa.",
+      "question": "Apakah boleh memotret altar?",
+      "answer": "Tanyakan kepada pengurus. Dahulukan kegiatan ibadah dan jangan mengambil foto dekat orang yang berdoa."
+    },
+    "en": {
+      "history": "Jin De Yuan is one of Jakarta’s oldest Chinese temples. Its courtyard, doorways and altars show how worship fits into Petak Sembilan.",
+      "walk": "From Jalan Pancoran, walk to Jalan Kemenangan III. Leave time for the market before continuing to Toasebio.",
+      "photo": "Frame the roofline from an open area outside the path used by worshippers carrying incense.",
+      "question": "May I photograph the altars?",
+      "answer": "Ask the temple staff. Give worship priority and avoid photographing people at close range as they pray."
+    }
+  },
+  "vihara-toasebio": {
+    "id": {
+      "history": "Kelenteng ini menjadi bagian jaringan tempat ibadah Glodok. Pintu dan ornamen atap dapat dilihat dari gang yang masih digunakan warga.",
+      "walk": "Lanjutkan dari Dharma Bhakti lewat Jalan Kemenangan III. Berhenti di tepi gang, lalu lanjutkan ke Gereja Santa Maria de Fatima.",
+      "photo": "Pakai sudut serong dari sisi gang agar atap dan pintu masuk terlihat tanpa menghalangi motor.",
+      "question": "Apa bedanya Toasebio dan Dharma Bhakti?",
+      "answer": "Keduanya kelenteng berbeda. Beri masing-masing waktu untuk melihat fasad dan suasana gang di sekitarnya."
+    },
+    "en": {
+      "history": "This temple is part of Glodok’s network of places of worship. Its doorway and roof ornament are visible from the working neighbourhood lane.",
+      "walk": "Continue from Dharma Bhakti along Jalan Kemenangan III. Stop at the edge of the lane before walking to Santa Maria de Fatima Church.",
+      "photo": "Shoot diagonally from the side of the lane to show the roof and entrance while leaving space for motorcycles.",
+      "question": "How does Toasebio differ from Dharma Bhakti?",
+      "answer": "They are separate temples. Allow time at each to see the frontage and the surrounding lanes."
+    }
+  },
+  "gereja-santa-maria-de-fatima": {
+    "id": {
+      "history": "Gereja Katolik ini memakai bangunan bergaya rumah Tionghoa. Perhatikan bagaimana atap dan halaman rumah dipertahankan dalam fungsi ibadah.",
+      "walk": "Dari Toasebio, tetap di sekitar Jalan Kemenangan III dan gunakan pintu yang ditunjukkan petugas. Kembali ke Pancoran untuk melanjutkan.",
+      "photo": "Lihat garis atap dari halaman saat dibuka dan hindari memotret misa.",
+      "question": "Kapan bisa melihat halaman?",
+      "answer": "Untuk tur arsitektur, datang di luar misa dan tanyakan akses di pintu masuk."
+    },
+    "en": {
+      "history": "This Catholic church occupies a Chinese-style house. Look at how its roof and domestic courtyard remain legible in its religious use.",
+      "walk": "From Toasebio, stay around Jalan Kemenangan III and use the entrance indicated by parish staff. Return to Pancoran to continue.",
+      "photo": "Look at the roofline from the courtyard when open and avoid photographing Mass.",
+      "question": "When can I see the courtyard?",
+      "answer": "For an architectural visit, come outside Mass and ask about access at the entrance."
+    }
+  },
+  "candra-naya": {
+    "id": {
+      "history": "Rumah keluarga Khouw mempertahankan susunan halaman dan atap tradisional di tengah pembangunan komersial modern.",
+      "walk": "Dari Glodok, ikuti Jalan Gajah Mada menuju kompleks yang memuat Candra Naya. Masuk lewat jalur pejalan kaki kompleks.",
+      "photo": "Dari halaman, bingkai atap rumah dengan bangunan tinggi di belakang untuk menunjukkan perubahan lingkungan.",
+      "question": "Apakah pintunya langsung menghadap jalan besar?",
+      "answer": "Masuk ke kompleks di Jalan Gajah Mada, lalu cari rambu menuju rumah bersejarah."
+    },
+    "en": {
+      "history": "The Khouw family residence retains traditional courtyards and roofs within a modern commercial development.",
+      "walk": "From Glodok, follow Jalan Gajah Mada to the complex containing Candra Naya and use its pedestrian entrance.",
+      "photo": "From the courtyard, frame the historic roof against the high-rise backdrop to show the changing neighbourhood.",
+      "question": "Is the house entrance directly on the main road?",
+      "answer": "Enter the complex on Jalan Gajah Mada and follow directions to the historic residence."
+    }
+  },
+  "museum-macan": {
+    "id": {
+      "history": "Museum ini memberi ruang pamer khusus bagi praktik seni modern dan kontemporer. Ruang dan urutan karya berubah mengikuti program.",
+      "walk": "Tuju AKR Tower di Kebon Jeruk. Setelah masuk, lihat denah pameran dan mulai dari galeri yang tercantum pada tiket.",
+      "photo": "Cari sudut yang menunjukkan hubungan karya dan ruang jika label mengizinkan foto. Hindari lampu kilat.",
+      "question": "Apakah koleksinya selalu sama?",
+      "answer": "Pameran berganti. Lihat kalender dan pilih sesi untuk pameran yang ingin dilihat."
+    },
+    "en": {
+      "history": "This museum provides dedicated exhibition space for modern and contemporary art. Gallery layouts and sequences change with the programme.",
+      "walk": "Head to AKR Tower in Kebon Jeruk. Once inside, consult the exhibition plan and start with the gallery listed on your ticket.",
+      "photo": "Where labels allow photography, frame the relationship between art and space. Avoid flash.",
+      "question": "Will I always see the same collection?",
+      "answer": "Exhibitions rotate. Check the calendar and pick a session for the show you want."
+    }
+  },
+  "museum-tekstil": {
+    "id": {
+      "history": "Bangunan museum memberi latar bagi koleksi kain Nusantara. Bandingkan tenun dengan batik untuk melihat bagaimana pola terbentuk melalui serat atau pewarnaan.",
+      "walk": "Masuk dari Jalan K.S. Tubun. Kunjungi galeri kain dahulu, kemudian tanyakan kegiatan batik sebelum meninggalkan halaman.",
+      "photo": "Dari halaman, foto serambi dan pintu utama. Di galeri, ikuti aturan fotografi untuk kain yang dipamerkan.",
+      "question": "Bisakah mencoba membatik?",
+      "answer": "Tanyakan sesi lokakarya saat merencanakan kunjungan. Sisihkan waktu khusus di luar tur galeri."
+    },
+    "en": {
+      "history": "The museum building houses textiles from across Indonesia. Compare woven and batik pieces to see how patterns are made with threads or dye.",
+      "walk": "Enter from Jalan K.S. Tubun. See the textile galleries first, then ask about batik activities before leaving the grounds.",
+      "photo": "From the grounds, frame the veranda and entrance. In galleries, follow photography rules for the textiles.",
+      "question": "Can I try making batik?",
+      "answer": "Ask about workshop sessions when planning your visit. Allow time outside the gallery tour."
+    }
+  },
+  "museum-prasasti": {
+    "id": {
+      "history": "Makam Kebon Jahe Kober menyimpan nisan, prasasti dan patung memorial. Tipografi dan lambang pada batu membantu membaca sejarah sosial Batavia.",
+      "walk": "Masuk dari Jalan Tanah Abang I No. 1. Susuri jalur utama, lalu kembali melalui jalur di antara monumen yang terbuka.",
+      "photo": "Gunakan cahaya samping untuk menonjolkan relief huruf. Tetap di jalur dan jangan menyentuh batu.",
+      "question": "Berapa waktu untuk membaca beberapa prasasti?",
+      "answer": "Sisihkan sekitar 45–60 menit agar bisa berhenti di beberapa nisan tanpa terburu-buru."
+    },
+    "en": {
+      "history": "The former Kebon Jahe Kober cemetery preserves gravestones, inscriptions and memorial sculpture. Lettering and symbols reveal aspects of Batavia’s social history.",
+      "walk": "Enter at Jalan Tanah Abang I No. 1. Follow the main path, then return along the open paths between memorials.",
+      "photo": "Use side light to reveal shallow lettering. Stay on paths and avoid touching the stone.",
+      "question": "How long should I allow to read a few inscriptions?",
+      "answer": "Allow about 45–60 minutes to pause at several memorials without rushing."
+    }
+  },
+  "museum-nasional": {
+    "id": {
+      "history": "Museum menghimpun arkeologi dan etnografi Indonesia. Arca dan benda keseharian memberi dua jalur untuk memahami fungsi material dalam masyarakat.",
+      "walk": "Datang melalui Jalan Medan Merdeka Barat. Periksa denah dan pilih dua bagian berdasarkan minat sebelum masuk galeri.",
+      "photo": "Ambil foto tampak depan dari halaman yang dibuka. Untuk detail benda, ikuti tanda di galeri.",
+      "question": "Bagaimana jika hanya punya satu jam?",
+      "answer": "Pilih satu kelompok koleksi, misalnya arca, dan baca label alih-alih mencoba semua ruang."
+    },
+    "en": {
+      "history": "The museum brings together Indonesian archaeology and ethnography. Sculpture and everyday objects offer two ways to understand how materials were used.",
+      "walk": "Approach via Jalan Medan Merdeka Barat. Check the floor plan and choose two sections before entering the galleries.",
+      "photo": "Frame the frontage from an open part of the forecourt. Follow gallery signs when photographing objects.",
+      "question": "What if I only have one hour?",
+      "answer": "Choose one collection, such as sculpture, and read the labels at a manageable pace."
+    }
+  },
+  "monas": {
+    "id": {
+      "history": "Tugu dan lidah api menandai perjuangan kemerdekaan di tengah Medan Merdeka. Bentang lapangan membuat skala monumen mudah dilihat dari jauh.",
+      "walk": "Masuk dari akses taman yang sedang dibuka, berjalan menuju kaki tugu dan pisahkan waktu naik dari waktu berkeliling lapangan.",
+      "photo": "Mundur di jalur lapangan agar tugu dan api masuk ke bingkai. Sudut dekat menekankan tinggi tugu.",
+      "question": "Apakah melihat tugu dari taman sama dengan naik ke puncak?",
+      "answer": "Untuk naik, cek tiket dan sesi pelataran puncak. Kunjungan taman dapat direncanakan terpisah."
+    },
+    "en": {
+      "history": "The obelisk and flame commemorate the independence struggle in the centre of Merdeka Square. The open grounds show the monument’s scale from a distance.",
+      "walk": "Enter via an open park gate, walk toward the base and allow separate time for the ascent and the grounds.",
+      "photo": "Step back on a square path to fit the obelisk and flame into one frame. A closer angle emphasizes height.",
+      "question": "Is seeing the tower from the park the same as going up?",
+      "answer": "Check tickets and time slots for the observation deck. You can plan a grounds visit separately."
+    }
+  },
+  "masjid-istiqlal": {
+    "id": {
+      "history": "Masjid nasional rancangan Friedrich Silaban menempatkan kubah besar di atas ruang salat yang ditopang deretan kolom. Letaknya berhadapan dengan katedral.",
+      "walk": "Mulai dari pintu pengunjung yang ditunjukkan petugas. Ikuti jalur tur dan gunakan penyeberangan saat meneruskan ke katedral.",
+      "photo": "Lihat bentuk kubah dari luar. Di ruang salat, ambil foto hanya dengan izin dan di luar jalur jamaah.",
+      "question": "Bisakah menggabungkan Istiqlal dan katedral?",
+      "answer": "Ya. Sisihkan waktu untuk masuk masing-masing dan sesuaikan kunjungan dengan jadwal ibadah."
+    },
+    "en": {
+      "history": "The national mosque designed by Friedrich Silaban puts a large dome over a prayer hall framed by columns. It faces the cathedral.",
+      "walk": "Start at the visitor entrance indicated by staff. Follow the tour path and use a marked crossing if continuing to the cathedral.",
+      "photo": "Look at the dome from outside. In the prayer hall, photograph only with permission and clear of worshippers.",
+      "question": "Can I pair Istiqlal and the cathedral?",
+      "answer": "Yes. Allow for separate entry at each and plan around services."
+    }
+  },
+  "katedral-jakarta": {
+    "id": {
+      "history": "Katedral bergaya Neo-Gotik dikenal lewat menara runcing dan jendela lengkung. Bandingkan arah vertikalnya dengan kubah Istiqlal di seberang.",
+      "walk": "Tuju Jalan Katedral, mulai dari halaman kemudian lanjutkan ke interior bila akses kunjungan sedang dibuka.",
+      "photo": "Dari halaman depan, mundur agar kedua menara utama terlihat bersama. Simpan kamera ketika misa berlangsung.",
+      "question": "Berapa lama untuk melihat fasad dan halaman?",
+      "answer": "Sekitar 20–30 menit cukup untuk bagian luar. Tambahkan waktu khusus untuk interior."
+    },
+    "en": {
+      "history": "The Gothic Revival cathedral is known for pointed spires and arched windows. Compare its vertical lines with the dome of Istiqlal across the road.",
+      "walk": "Head to Jalan Katedral, start at the forecourt and continue inside when visitor access is open.",
+      "photo": "Step back in the forecourt to frame both main spires. Put the camera away during Mass.",
+      "question": "How long should I allow for the facade and forecourt?",
+      "answer": "About 20–30 minutes is enough for the exterior. Allow extra time for the interior."
+    }
+  },
+  "lapangan-banteng": {
+    "id": {
+      "history": "Bekas Waterlooplein berkembang menjadi ruang publik dengan Monumen Pembebasan Irian Barat sebagai titik pusat.",
+      "walk": "Dari katedral, gunakan penyeberangan menuju sisi lapangan. Kelilingi jalur utama sebelum keluar ke arah Pasar Baru.",
+      "photo": "Ambil foto dari jalur melingkar agar patung, alas dan ruang terbuka terlihat dalam satu bidang.",
+      "question": "Apa yang bisa dilihat tanpa menunggu acara?",
+      "answer": "Fokus pada monumen dan bentuk lapangan. Jalur perimeter memberi beberapa sudut pandang."
+    },
+    "en": {
+      "history": "The former Waterlooplein became a public space centred on the West Irian Liberation Monument.",
+      "walk": "From the cathedral, use a crossing to reach the square. Follow the perimeter before continuing toward Pasar Baru.",
+      "photo": "Shoot from the perimeter path to frame the statue, pedestal and open space together.",
+      "question": "What can I see without waiting for an event?",
+      "answer": "Focus on the monument and the shape of the square. The perimeter gives several viewpoints."
+    }
+  },
+  "galeri-nasional": {
+    "id": {
+      "history": "Kompleks galeri menghubungkan bangunan lama dengan ruang pamer seni rupa Indonesia. Denah gedung membantu memahami letak pameran tetap dan temporer.",
+      "walk": "Masuk dari Jalan Medan Merdeka Timur. Catat huruf atau nama gedung di tiket, lalu susuri halaman menuju pintu pameran.",
+      "photo": "Foto fasad dari halaman. Di dalam, gunakan aturan foto yang tertera pada tiap pameran.",
+      "question": "Bisakah melihat semua galeri dalam satu jam?",
+      "answer": "Pilih satu pameran dan gedungnya untuk kunjungan singkat. Sisakan waktu untuk berpindah jika menambah pameran."
+    },
+    "en": {
+      "history": "The complex connects older buildings with galleries of Indonesian visual art. The site plan helps separate permanent and temporary exhibitions.",
+      "walk": "Enter from Jalan Medan Merdeka Timur. Note the building name or letter on your ticket and cross the grounds to the exhibition entrance.",
+      "photo": "Photograph the frontage from the grounds. Indoors, use the rules posted for each exhibition.",
+      "question": "Can I see all the galleries in an hour?",
+      "answer": "Pick one exhibition and building for a short visit. Allow walking time between buildings if you add another show."
+    }
+  },
+  "gedung-kesenian-jakarta": {
+    "id": {
+      "history": "Gedung pertunjukan di dekat Pasar Baru ini mempertahankan fasad neoklasik. Portiko menandai peralihan dari jalan yang ramai ke ruang pertunjukan.",
+      "walk": "Mulai di sisi Jalan Gedung Kesenian, lihat portiko dari trotoar, lalu lanjutkan ke pintu Pasar Baru atau masuk sesuai tiket acara.",
+      "photo": "Berdiri di titik aman yang sejajar dengan portiko untuk menangkap simetri fasad.",
+      "question": "Bisakah masuk saat tidak ada pertunjukan?",
+      "answer": "Rencanakan melihat fasad dari luar. Untuk melihat ruang pertunjukan, cek agenda dan akses acara."
+    },
+    "en": {
+      "history": "The theatre near Pasar Baru retains a neoclassical frontage. Its portico marks the transition from the busy street to the performance venue.",
+      "walk": "Start on Jalan Gedung Kesenian, see the portico from the pavement, then continue to Pasar Baru or enter with a performance ticket.",
+      "photo": "Use a safe vantage point facing the portico to capture the frontage’s symmetry.",
+      "question": "Can I enter when there is no performance?",
+      "answer": "Plan to see the frontage from outside. Check the programme and event access for the auditorium."
+    }
+  },
+  "pasar-baru": {
+    "id": {
+      "history": "Koridor perdagangan lama ini berkembang dekat pusat kota dengan usaha tekstil, pakaian dan perlengkapan. Gapura memberi penanda yang jelas untuk mulai berjalan.",
+      "walk": "Masuk dari gapura selatan dekat Jalan Pos. Ikuti koridor utama dahulu sebelum memilih gang toko yang ingin disinggahi.",
+      "photo": "Ambil bingkai dari sisi gapura dan lihat deret toko menjauh sepanjang koridor. Jaga jalur pembeli tetap terbuka.",
+      "question": "Apakah halte Pasar Baru sama dengan pintu pasarnya?",
+      "answer": "Tuju gapura Pasar Baru di Jalan Pos untuk mulai berjalan, lalu pilih halte untuk berangkat atau pulang."
+    },
+    "en": {
+      "history": "This historic shopping corridor near the city centre grew around textile, clothing and supply businesses. The gateway gives the walk a clear starting point.",
+      "walk": "Enter through the southern gateway near Jalan Pos. Follow the main corridor before choosing side lanes and shops.",
+      "photo": "Frame the line of shops from the edge of the gateway and keep the walking lane open.",
+      "question": "Is the Pasar Baru stop the market entrance?",
+      "answer": "Head to the Pasar Baru gateway on Jalan Pos to start the walk. Use the transit stop for arrival or departure."
+    }
+  },
+  "gedung-filatelie": {
+    "id": {
+      "history": "Bekas gedung pos ini menampilkan deretan lengkung dan jalur ruang yang sekarang menampung kegiatan Pos Bloc.",
+      "walk": "Dari gapura Pasar Baru, ikuti Jalan Pos ke pintu Pos Bloc. Lihat fasad terlebih dahulu, lalu pilih ruang sesuai kegiatan yang tersedia.",
+      "photo": "Ambil sudut serong yang mengikuti deret lengkung. Gunakan penyeberangan bila ingin melihat seluruh fasad.",
+      "question": "Di mana mencari jadwal kegiatan?",
+      "answer": "Lihat agenda Pos Bloc dan sisihkan waktu tersendiri untuk kegiatan dengan tiket atau tempat terbatas."
+    },
+    "en": {
+      "history": "This former post office has an arcaded frontage and a sequence of rooms now used by Pos Bloc.",
+      "walk": "From the Pasar Baru gate, follow Jalan Pos to Pos Bloc. See the frontage first, then pick a space based on what is on.",
+      "photo": "Shoot diagonally along the arcade. Use a crossing if you want to see the full frontage from across the street.",
+      "question": "Where can I find event times?",
+      "answer": "Check the Pos Bloc programme and allow a separate slot for ticketed or limited-capacity events."
+    }
+  },
+  "dunia-fantasi": {
+    "id": {
+      "history": "Dufan adalah bagian rekreasi Ancol dengan zona bertema dan wahana berskala besar. Susun kunjungan berdasarkan jenis wahana, bukan urutan letaknya saja.",
+      "walk": "Tuju gerbang Dufan setelah masuk kawasan Ancol. Dari gerbang, pilih satu wahana prioritas dan susuri zona berdekatan saat antreannya panjang.",
+      "photo": "Foto gerbang dan papan zona sebelum antre. Simpan ponsel pada wahana yang mewajibkan barang disimpan.",
+      "question": "Apa yang harus dicek untuk anak-anak?",
+      "answer": "Periksa tinggi minimum pada wahana pilihan sebelum membeli tiket dan siapkan atraksi pengganti."
+    },
+    "en": {
+      "history": "Dufan is Ancol’s amusement park, with themed zones and large rides. Plan around the kinds of rides you want and how their queues move.",
+      "walk": "After entering Ancol, head to the Dufan gate. Choose one priority ride and explore nearby zones if its queue is long.",
+      "photo": "Photograph the entrance and zone signs before queueing. Put your phone away on rides that require loose items to be stored.",
+      "question": "What should I check for children?",
+      "answer": "Check the height limits of priority rides before buying tickets and pick alternatives."
+    }
+  },
+  "seaworld-ancol": {
+    "id": {
+      "history": "Sea World memakai terowongan dan tangki dengan sudut pandang berbeda untuk memperkenalkan satwa air. Urutan ruang membantu membedakan pengalaman terowongan dan pameran tangki.",
+      "walk": "Di dalam Ancol, tuju pintu Sea World. Lihat papan arah, kunjungi terowongan saat longgar dan lanjutkan ke tangki kecil.",
+      "photo": "Dekatkan kamera ke kaca tanpa menyentuhnya dan matikan lampu kilat untuk mengurangi pantulan.",
+      "question": "Bisakah memakai tiket Dufan untuk Sea World?",
+      "answer": "Pilih tiket yang secara jelas mencantumkan Sea World. Periksa juga cakupan tiket gerbang kawasan Ancol."
+    },
+    "en": {
+      "history": "Sea World uses a tunnel and individual tanks to show aquatic animals from different perspectives. The layout gives varied ways to observe them.",
+      "walk": "Inside Ancol, head to the Sea World entrance. Check signs, visit the tunnel when it is clear, then continue to the smaller tanks.",
+      "photo": "Move the camera close to the glass without touching it and turn off flash to reduce reflections.",
+      "question": "Can I use a Dufan ticket for Sea World?",
+      "answer": "Select admission that explicitly includes Sea World. Check what the Ancol entrance ticket covers as well."
+    }
+  },
+  "museum-joang-45": {
+    "id": {
+      "history": "Bekas Hotel Schomper menjadi tempat kegiatan pemuda pada masa menuju kemerdekaan. Pintu masuk dan ruang pamer menghubungkan sejarah gedung dengan tokoh-tokoh pergerakan.",
+      "walk": "Datang dari Jalan Menteng Raya. Mulai di fasad, lalu lihat penjelasan sejarah gedung sebelum masuk ke ruang dokumentasi.",
+      "photo": "Foto deretan kolom dari halaman yang dibuka. Di dalam, utamakan membaca label sebelum mengambil gambar.",
+      "question": "Apa bedanya dengan Museum Perumusan Naskah Proklamasi?",
+      "answer": "Joang 45 memberi konteks gerakan pemuda dan perjuangan. Museum di Imam Bonjol memusatkan perhatian pada penyusunan naskah."
+    },
+    "en": {
+      "history": "The former Schomper Hotel hosted youth activities in the years leading to independence. Its rooms connect the building’s story with the people of the movement.",
+      "walk": "Approach from Jalan Menteng Raya. Start at the frontage and read the building history before moving into the documentary displays.",
+      "photo": "Frame the row of columns from a public part of the grounds. Indoors, read display labels before taking photos.",
+      "question": "How does this differ from the Proclamation Text Museum?",
+      "answer": "Joang 45 covers youth activism and the independence movement. The Imam Bonjol museum focuses on drafting the proclamation."
+    }
+  },
+  "museum-perumusan-naskah-proklamasi": {
+    "id": {
+      "history": "Rumah yang pernah dihuni Laksamana Maeda menyimpan konteks penyusunan naskah proklamasi pada Agustus 1945. Tata ruang membantu mengikuti urutan peristiwa.",
+      "walk": "Masuk dari Jalan Imam Bonjol. Ikuti penjelasan ruang perundingan dan pengetikan sebelum kembali ke halaman depan.",
+      "photo": "Ambil tampak utama dari halaman yang dibuka untuk menonjolkan skala rumah. Ikuti aturan foto ruang pamer.",
+      "question": "Bagaimana mengikuti alur jika kunjungan singkat?",
+      "answer": "Baca panel kronologi dahulu, lalu cari ruang yang berkaitan dengan perumusan dan pengetikan."
+    },
+    "en": {
+      "history": "Admiral Maeda’s former residence gives context to the drafting of the proclamation in August 1945. Its rooms help trace the sequence of events.",
+      "walk": "Enter from Jalan Imam Bonjol. Follow the displays about discussion and typing, then return to the front grounds.",
+      "photo": "Frame the main frontage from an open part of the grounds to show the scale of the house. Follow gallery photography rules.",
+      "question": "How can I follow the story on a short visit?",
+      "answer": "Read the chronology first, then look for the rooms associated with drafting and typing."
+    }
+  },
+  "taman-menteng": {
+    "id": {
+      "history": "Taman menempati bekas lahan Stadion Menteng. Lapangan olahraga dan struktur kaca menunjukkan perubahan dari stadion menjadi ruang publik sehari-hari.",
+      "walk": "Masuk dari Jalan H.O.S. Cokroaminoto, putari lapangan melalui jalur pejalan kaki, lalu lanjutkan ke arah Taman Suropati bila ingin menambah taman.",
+      "photo": "Foto bangunan kaca dari jalur luar lapangan, dengan pepohonan di bingkai. Jaga jarak dari pemain.",
+      "question": "Haruskah menyeberangi lapangan untuk berkeliling?",
+      "answer": "Gunakan jalur di tepinya agar tidak mengganggu kegiatan olahraga."
+    },
+    "en": {
+      "history": "The park occupies the former Menteng Stadium site. Sports courts and glass structures show its shift from stadium to everyday public space.",
+      "walk": "Enter from Jalan H.O.S. Cokroaminoto, circle the courts on pedestrian paths and continue toward Suropati Park if you want another park stop.",
+      "photo": "Frame the glass structures and trees from a path outside the courts. Keep clear of players.",
+      "question": "Do I need to cross the courts to walk around?",
+      "answer": "Use the perimeter paths to avoid interrupting games."
+    }
+  },
+  "taman-suropati": {
+    "id": {
+      "history": "Taman di Menteng ini mempertemukan ruang teduh dengan karya patung dari negara-negara ASEAN. Pelat patung memberi konteks yang hilang jika hanya melintas.",
+      "walk": "Mulai dari sisi Jalan Diponegoro, ikuti jalur melingkar dan pilih bangku di tepi sebagai titik akhir.",
+      "photo": "Bingkai satu patung bersama kanopi pohon. Foto pelatnya secara terpisah agar tetap terbaca.",
+      "question": "Apa perbedaan dengan Taman Menteng?",
+      "answer": "Utamakan Suropati untuk patung dan jalur teduh. Pilih Menteng untuk lapangan olahraga dan bangunan kaca."
+    },
+    "en": {
+      "history": "This shaded Menteng park contains sculptures from ASEAN countries. Their plaques give context that is easy to miss on a quick walk through.",
+      "walk": "Start on the Jalan Diponegoro side, follow the loop and choose a bench near the edge as a finishing point.",
+      "photo": "Frame a sculpture under the trees. Photograph its plaque separately so the text stays readable.",
+      "question": "How does this differ from Menteng Park?",
+      "answer": "Choose Suropati for sculpture and shade. Choose Menteng for sports courts and glass structures."
+    }
+  },
+  "museum-sumpah-pemuda": {
+    "id": {
+      "history": "Kramat 106 terkait Kongres Pemuda 1928. Pameran menjelaskan hubungan antara para peserta, ikrar pemuda dan lagu Indonesia Raya.",
+      "walk": "Masuk dari Jalan Kramat Raya. Ikuti kronologi kongres sebelum melihat foto dan benda yang berkaitan dengan para peserta.",
+      "photo": "Foto bagian depan dari ruang aman dekat pintu sebab lalu lintas Jalan Kramat Raya ramai.",
+      "question": "Apa yang dibaca pertama kali?",
+      "answer": "Mulai dengan panel Kongres Pemuda agar nama dan tanggal pada foto berikutnya mudah dipahami."
+    },
+    "en": {
+      "history": "Kramat 106 is associated with the 1928 Youth Congress. The displays connect the delegates, the pledge and the song Indonesia Raya.",
+      "walk": "Enter from Jalan Kramat Raya. Read the congress chronology before exploring photos and objects associated with its delegates.",
+      "photo": "Photograph the exterior from a safe space near the entrance, away from traffic on Jalan Kramat Raya.",
+      "question": "What should I read first?",
+      "answer": "Start with the Youth Congress panel so names and dates in the photos make sense."
+    }
+  },
+  "taman-ismail-marzuki": {
+    "id": {
+      "history": "Pusat kesenian Cikini menggabungkan panggung, galeri dan ruang baca. Bangunan serta pelataran memberi gambaran bagaimana program publik dibagi di satu kompleks.",
+      "walk": "Masuk dari Jalan Cikini Raya. Cek nama gedung untuk acara, susuri pelataran, lalu kembali ke pintu yang tercantum pada tiket.",
+      "photo": "Gunakan area terbuka untuk menangkap massa bangunan tanpa menghalangi antrean masuk.",
+      "question": "Bisakah datang tanpa tiket acara?",
+      "answer": "Rencanakan melihat ruang publik yang dibuka. Pertunjukan dan beberapa program memakai aturan masuk masing-masing."
+    },
+    "en": {
+      "history": "Cikini’s arts centre combines stages, galleries and reading spaces. Its buildings and courts show how public programmes share one complex.",
+      "walk": "Enter from Jalan Cikini Raya. Identify the event building, explore the grounds and return to the door shown on your ticket.",
+      "photo": "Use open space to frame the buildings without blocking entry queues.",
+      "question": "Can I come without an event ticket?",
+      "answer": "Plan around the public spaces that are open. Performances and some programmes have their own admission rules."
+    }
+  },
+  "perpustakaan-nasional": {
+    "id": {
+      "history": "Gedung bertingkat menampung layanan koleksi dan ruang baca nasional. Lantai layanan berbeda fungsi, sehingga menentukan koleksi terlebih dahulu menghemat perpindahan.",
+      "walk": "Masuk dari Jalan Medan Merdeka Selatan. Mulai dari layanan informasi untuk menemukan lantai koleksi, kemudian gunakan lift sesuai kebutuhan.",
+      "photo": "Ambil gambar eksterior dari ruang publik. Di ruang baca, ikuti aturan foto dan jaga privasi pembaca.",
+      "question": "Apa yang dibawa untuk memakai layanan koleksi?",
+      "answer": "Cek pendaftaran dan identitas yang diterima pada situs perpustakaan. Perhatikan aturan loker untuk tas."
+    },
+    "en": {
+      "history": "The high-rise houses national collections and reading services. Floors serve different purposes, so choosing a collection first saves time.",
+      "walk": "Enter from Jalan Medan Merdeka Selatan. Start at the information desk to find the collection floor and take the lift as needed.",
+      "photo": "Photograph the exterior from public space. In reading rooms, follow photography rules and respect readers’ privacy.",
+      "question": "What should I bring to use the collections?",
+      "answer": "Check registration and accepted ID on the library website. Note locker rules for bags."
+    }
+  }
+}

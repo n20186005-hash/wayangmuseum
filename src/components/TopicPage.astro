@@ -76,11 +76,17 @@ const schema = {
     {visit?.rating && <p><a href={visit.rating.source}>{visit.rating[locale]} · {id ? 'Sumber data Google Maps' : 'Google Maps data source'}</a></p>}
     {visit && <a href={visit.map}>Google Maps ↗</a>}
   </div></section>
-  {visit && <section class="section soft"><div class="wrap">
+  {visit?.management && <section id="pengelola" class="section soft"><div class="wrap">
+    <h2>{id ? `Tentang ${visit.label}` : `About ${visit.label}`}</h2>
+    <p>{visit.management.description}</p>
+    <p>{visit.history}</p>
+    <a href={visit.management.source}>{id ? 'Sumber pengelolaan' : 'Management source'} ↗</a>
+  </div></section>}
+  {visit && <section class={visit.isNew ? 'section' : 'section soft'}><div class="wrap">
     <h2>{id ? 'Informasi kunjungan' : 'Visitor information'}</h2>
     <dl>
       <dt>{id ? 'Lokasi' : 'Location'}</dt><dd>{visit.location}, Jakarta</dd>
-      {visit.manager && <><dt>{id ? 'Pengelola' : 'Operator'}</dt><dd>{visit.manager}</dd></>}
+      {!visit.management && visit.manager && <><dt>{id ? 'Pengelola' : 'Operator'}</dt><dd>{visit.manager}</dd></>}
       {visit.access && <><dt>{id ? 'Akses, jam dan tiket' : 'Access, hours and tickets'}</dt><dd>{visit.access}</dd></>}
     </dl>
     <a href={visit.source}>{id ? 'Informasi tempat' : 'Destination information'} ↗</a>

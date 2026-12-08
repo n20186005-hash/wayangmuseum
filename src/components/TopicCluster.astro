@@ -1,9 +1,10 @@
 ---
 import { topicsId, topicsEn, GROUP_LABELS_ID, type TopicGroup } from '../data/topics';
+import places from '../data/nearby-places.json';
 import { type Locale } from '../data/site';
 interface Props { locale: Locale; }
 const { locale } = Astro.props;
-const order: TopicGroup[] = ['visit', 'culture', 'nearby', 'food', 'route'];
+const order: TopicGroup[] = ['visit', 'culture', 'food', 'route'];
 const labelsEn: Record<TopicGroup, string> = {
   visit: 'Visiting & practical info',
   culture: 'Wayang, history & collection',
@@ -14,6 +15,22 @@ const labelsEn: Record<TopicGroup, string> = {
 const list = locale === 'id'
   ? Object.values(topicsId)
   : Object.values(topicsEn);
+const nearby = list.filter(t => t.group === 'nearby');
+const areaBySlug = new Map(places.map(place => [place.slug, place.area]));
+const areaLabels = [
+  ['kota-tua', 'Kota Tua', 'Old Town'],
+  ['glodok', 'Glodok', 'Glodok'],
+  ['pesisir', 'Sunda Kelapa & Marunda', 'Sunda Kelapa & Marunda'],
+  ['pusat', 'Jakarta Pusat', 'Central Jakarta'],
+  ['barat', 'Jakarta Barat', 'West Jakarta'],
+  ['ancol', 'Ancol', 'Ancol'],
+];
+const nearbyGroups = areaLabels.map(([area, id, en]) => ({
+  label: locale === 'id' ? id : en,
+  items: nearby.filter(t =>
+    (areaBySlug.get(t.slug) ?? (t.slug === 'museum-wayang-dan-museum-bahari' ? 'pesisir' : 'kota-tua')) === area
+  ),
+}));
 const groups = order.map(g => ({
   key: g,
   label: locale === 'id' ? GROUP_LABELS_ID[g] : labelsEn[g],
@@ -25,12 +42,22 @@ const groups = order.map(g => ({
   <h2>{locale === 'id' ? 'Panduan lengkap Museum Wayang & Kota Tua' : 'Complete guides to Wayang Museum & Kota Tua'}</h2>
   <div class="cluster-grid">
     {groups.map(group => (
-      <div class="cluster-group" id={group.key === 'nearby' ? 'sekitar' : undefined}>
-        <h3>{group.key === 'nearby' && locale === 'id' ? 'Tempat wisata di sekitar Museum Wayang' : group.label}</h3>
+      <div class="cluster-group">
+        <h3>{group.label}</h3>
         <ul>{group.items.map(t => (
           <li><a href={locale === 'id' ? `/${t.slug}/` : `/en/${t.slug}/`}>{t.h1}</a></li>
         ))}</ul>
       </div>
+    ))}
+  </div>
+</div></section>
+<section id="sekitar" class="section soft"><div class="wrap">
+  <h2>{locale === 'id' ? 'Tempat wisata di sekitar Museum Wayang' : labelsEn.nearby}</h2>
+  <div class="cluster-grid">
+    {nearbyGroups.map(group => (
+      <div class="cluster-group"><h3>{group.label}</h3><ul>{group.items.map(t => (
+        <li><a href={locale === 'id' ? `/${t.slug}/` : `/en/${t.slug}/`}>{t.h1}</a></li>
+      ))}</ul></div>
     ))}
   </div>
 </div></section>

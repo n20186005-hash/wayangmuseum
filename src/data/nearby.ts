@@ -1,3 +1,5 @@
+import editorial from './nearby-editorial.json';
+import { managementFor } from './nearby-management';
 import { harborRouteSlug, harborRouteStops } from './kali-besar-route';
 import type { Locale } from './site';
 import type { TopicContent } from './topics';
@@ -120,7 +122,9 @@ export function destination(slug: string, locale: Locale) {
     transport: place && ['rumah-si-pitung', 'masjid-al-alam-marunda'].includes(place.slug)
       ? (lang ? 'Set a drop-off in the old village in Marunda. Walk the final stretch between the stilt house and the mosque.' : 'Atur titik turun di kampung lama Marunda. Lanjutkan berjalan kaki antara rumah panggung dan masjid.')
       : connections[area][lang],
-    manager: organizations[place?.slug ?? oldKey]?.[lang],
+    manager: organizations[key]?.[lang],
+    management: place ? managementFor(key, locale) : undefined,
+    history: place ? editorial[place.slug as keyof typeof editorial][locale].history : undefined,
     source: place ? (localSources[place.slug] ?? place.reference) : old[3],
     rating: ratings[key],
     photo: photo ? { path: `/assets/nearby/${key}.webp`, source: photo } : undefined,
@@ -134,19 +138,11 @@ export function nearbyTopics(locale: Locale): Record<string, TopicContent> {
   return Object.fromEntries(places.map(place => {
     const { slug, address, area } = place;
     const name = id ? place.id : place.en;
+    const guide = editorial[slug as keyof typeof editorial][locale];
     const detail = id ? place.detailId : place.detailEn;
     const tip = id ? place.tipId : place.tipEn;
     const approach = destination(slug, locale)!.transport;
     const related = places.filter(other => other.area === area && other.slug !== slug).slice(0, 3).map(other => other.slug);
-    const quickVisit = ({
-      'kota-tua': ['Gabungkan dengan satu museum di sekitar Taman Fatahillah. Untuk rute singkat, selesaikan bagian di alun-alun sebelum berjalan ke kanal.', 'Pair this stop with one museum around Fatahillah Square. On a short outing, finish around the square before heading toward the canal.'],
-      glodok: ['Mulai dari Jalan Pancoran, lanjutkan ke tujuan ini, lalu gunakan Jalan Kemenangan untuk kembali ke koridor utama.', 'Start on Jalan Pancoran, visit this stop, then use Jalan Kemenangan to return to the main road.'],
-      pesisir: ['Pisahkan waktu perjalanan dari waktu di lokasi. Jika meneruskan ke Museum Bahari, masukkan Jalan Pasar Ikan sebagai tujuan berikutnya.', 'Allow for travel separately from time on site. If continuing to the Maritime Museum, use Jalan Pasar Ikan as the next destination.'],
-      pusat: ['Pasangkan dengan satu tempat terdekat saja bila berangkat dari Kota Tua setelah makan siang. Simpan waktu untuk perjalanan kembali.', 'Pair this with just one nearby stop if leaving Kota Tua after lunch. Allow time for the return journey.'],
-      barat: ['Jadikan tempat ini tujuan utama, lalu tentukan waktu kembali berdasarkan lalu lintas menuju Kota Tua.', 'Make this your main stop and choose a return time with Kota Tua traffic in mind.'],
-      ancol: ['Selesaikan tiket kawasan dan tiket atraksi sebelum menambah tujuan lain di Ancol pada hari yang sama.', 'Sort out gate and attraction tickets before adding another Ancol stop on the same day.'],
-    } as Record<string, [string, string]>)[area];
-    const pair = quickVisit?.[id ? 0 : 1] ?? approach;
     return [slug, {
       slug, group: 'nearby',
       title: id ? `${name}, Jakarta — lokasi dan panduan kunjungan` : `${name}, Jakarta — location and visitor guide`,
@@ -156,20 +152,21 @@ export function nearbyTopics(locale: Locale): Record<string, TopicContent> {
       updated: '',
       sections: [
         { id: 'rencana', heading: id ? 'Yang bisa dilihat dan dilakukan' : 'What to see and do', paragraphs: [tip] },
-        { id: 'kombinasi', heading: id ? 'Rencana singgah' : 'How to fit this stop into your day', paragraphs: [pair] },
+        { id: 'kombinasi', heading: id ? 'Rute berjalan kaki di lokasi' : 'On-foot route at the destination', paragraphs: [guide.walk] },
+        { id: 'foto', heading: id ? 'Sudut foto' : 'Photo viewpoints', paragraphs: [guide.photo] },
       ],
       faq: id ? [
         { q: `Di mana ${name}?`, a: `Tuju ${address}, Jakarta. Tombol peta membuka pencarian lokasi ini.` },
         { q: 'Bagaimana cara menuju lokasi dari Museum Wayang?', a: approach },
         { q: 'Apa yang sebaiknya diprioritaskan saat berkunjung?', a: tip },
-        { q: 'Bagaimana memasukkan tempat ini dalam rute?', a: pair },
-        { q: 'Di mana melihat foto tempat ini?', a: 'Lihat foto di bagian informasi kunjungan dan buka tautan Wikimedia Commons untuk keterangan pengambilan foto.' },
+        { q: guide.question, a: guide.answer },
+        { q: 'Dari mana mengambil foto?', a: guide.photo },
       ] : [
         { q: `Where is ${name}?`, a: `Head to ${address}, Jakarta. The map link opens a search for this location.` },
         { q: 'How do I get there from the Wayang Museum?', a: approach },
         { q: 'What should I prioritise during a visit?', a: tip },
-        { q: 'How can I fit this place into my itinerary?', a: pair },
-        { q: 'Where can I see a photo of the destination?', a: 'See the image in Visitor information and open its Wikimedia Commons link for the photo details.' },
+        { q: guide.question, a: guide.answer },
+        { q: 'Where should I take a photo?', a: guide.photo },
       ],
       related: [...(harborRouteStops.includes(slug) ? [harborRouteSlug] : []), ...related, route],
       sources: [{ label: name, href: place.reference }, ...(localSources[slug] ? [{ label: id ? 'Informasi pengunjung' : 'Visitor information', href: localSources[slug] }] : [])],
