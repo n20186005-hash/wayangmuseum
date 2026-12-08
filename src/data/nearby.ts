@@ -1,3 +1,4 @@
+import { harborRouteSlug, harborRouteStops } from './kali-besar-route';
 import type { Locale } from './site';
 import type { TopicContent } from './topics';
 import places from './nearby-places.json';
@@ -170,7 +171,7 @@ export function nearbyTopics(locale: Locale): Record<string, TopicContent> {
         { q: 'How can I fit this place into my itinerary?', a: pair },
         { q: 'Where can I see a photo of the destination?', a: 'See the image in Visitor information and open its Wikimedia Commons link for the photo details.' },
       ],
-      related: [...related, route],
+      related: [...(harborRouteStops.includes(slug) ? [harborRouteSlug] : []), ...related, route],
       sources: [{ label: name, href: place.reference }, ...(localSources[slug] ? [{ label: id ? 'Informasi pengunjung' : 'Visitor information', href: localSources[slug] }] : [])],
     } satisfies TopicContent];
   }));

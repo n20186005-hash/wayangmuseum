@@ -1,3 +1,4 @@
+import { harborRoute, harborRouteSlug } from './kali-besar-route';
 import { nearbyTranslations } from './nearby-translations';
 import { nearbyTopics } from './nearby';
 import { sources } from './site';
@@ -47,6 +48,7 @@ export const GROUP_LABELS_ID: Record<TopicGroup, string> = {
 
 export const topicsId: Record<string, TopicContent> = {
   ...nearbyTopics('id'),
+  [harborRouteSlug]: harborRoute('id'),
   // ───────────────────────── A. Kunjungan & informasi praktis ─────────────────────────
   'jam-buka-museum-wayang': {
     slug: 'jam-buka-museum-wayang', group: 'visit',
@@ -674,7 +676,7 @@ export const topicsId: Record<string, TopicContent> = {
       { q: 'Berapa jarak jalan kaki?', a: 'Sangat dekat, beberapa menit dari pintu museum ke alun-alun.' },
       { q: 'Gratis masuk taman?', a: 'Ya, Taman Fatahillah bebas masuk; museum butuh tiket.' }
     ],
-    related: ['museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-setengah-hari-kota-tua'],
+    related: [harborRouteSlug, 'museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-setengah-hari-kota-tua'],
     sources: museumSources
   },
   'museum-wayang-dan-museum-sejarah-jakarta': {
@@ -1157,6 +1159,7 @@ export const topicsId: Record<string, TopicContent> = {
 // ───────────────────────── English subset (auxiliary) ─────────────────────────
 export const topicsEn: Record<string, TopicContent> = {
   ...nearbyTopics('en'),
+  [harborRouteSlug]: harborRoute('en'),
   ...nearbyTranslations,
   'jam-buka-museum-wayang': {
     slug: 'jam-buka-museum-wayang', group: 'visit',
@@ -1441,7 +1444,7 @@ export const topicsEn: Record<string, TopicContent> = {
     faq: [
       { q: 'How far is the walk?', a: 'Very close, a few minutes from the museum door to the square.' }
     ],
-    related: ['museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-setengah-hari-kota-tua'],
+    related: [harborRouteSlug, 'museum-wayang-dan-museum-sejarah-jakarta', 'museum-wayang-dan-museum-seni-rupa-dan-keramik', 'itinerary-setengah-hari-kota-tua'],
     sources: museumSourcesEn
   },
   'itinerary-sehari-di-kota-tua': {
