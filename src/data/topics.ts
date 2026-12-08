@@ -1,3 +1,4 @@
+import legacyTopicEn from './legacy-topic-en.json';
 import { harborRoute, harborRouteSlug } from './kali-besar-route';
 import { nearbyTranslations } from './nearby-translations';
 import { nearbyTopics } from './nearby';
@@ -242,7 +243,7 @@ export const topicsId: Record<string, TopicContent> = {
     ],
     faq: [
       { q: 'Cukup 1 jam?', a: 'Untuk pameran inti cukup, tetapi ruang imersif dan pertunjukan butuh tambahan waktu.' },
-      { q: 'Worth it for kids?', a: 'Ya, bila disiapkan sebagai kunjungan interaktif; lihat Museum Wayang untuk anak.' }
+      { q: 'Cocok untuk anak-anak?', a: 'Ya, bila disiapkan sebagai kunjungan interaktif; lihat Museum Wayang untuk anak.' }
     ],
     related: ['panduan-kunjungan-museum-wayang', 'itinerary-setengah-hari-kota-tua', 'museum-wayang-untuk-anak'],
     sources: museumSources
@@ -1157,7 +1158,22 @@ export const topicsId: Record<string, TopicContent> = {
 };
 
 // ───────────────────────── English subset (auxiliary) ─────────────────────────
+const legacyTranslations = Object.fromEntries(
+  Object.entries(legacyTopicEn).map(([slug, translated]) => {
+    const original = topicsId[slug];
+    return [slug, {
+      ...original,
+      ...translated,
+      updated: '29 October 2026',
+      sources: original.sources?.map(source =>
+        museumSourcesEn.find(english => english.href === source.href) ?? source
+      ),
+    } satisfies TopicContent];
+  })
+);
+
 export const topicsEn: Record<string, TopicContent> = {
+  ...legacyTranslations,
   ...nearbyTopics('en'),
   [harborRouteSlug]: harborRoute('en'),
   ...nearbyTranslations,
@@ -1275,7 +1291,7 @@ export const topicsEn: Record<string, TopicContent> = {
     description: 'Take TransJakarta to Wayang Museum: alight at a halt near Kota Tua, then walk to Taman Fatahillah. Confirm active corridor.',
     h1: 'Wayang Museum by TransJakarta',
     lead: 'Several TransJakarta corridors serve halts around Kota Tua. Alight at the nearest halt then walk to Taman Fatahillah; confirm the current corridor and halt with TransJakarta.',
-    updated: '29 Oktober 2026',
+    updated: '29 October 2026',
     sections: [
       { id: 'corridor', heading: 'Corridor & halt', paragraphs: [
         'TransJakarta routes serving Kota Tua can change; check the app or official info for the nearest halt to Taman Fatahillah.' ] },
@@ -1478,7 +1494,7 @@ export const topicsEn: Record<string, TopicContent> = {
     description: 'Wayang Museum is closed Mondays. Plan a Monday with other open museums/spaces, or enjoy the square and cafés.',
     h1: 'Kota Tua Museums Open on Mondays',
     lead: 'Wayang Museum is closed every Monday. For a Monday visit, verify which other museums are open, or enjoy Taman Fatahillah, Kali Besar and cafés as indoor alternatives.',
-    updated: '29 Oktober 2026',
+    updated: '29 October 2026',
     sections: [
       { id: 'mon', heading: 'Monday note', paragraphs: [
         'Wayang Museum is closed Mondays per both opening-hours sources.',

@@ -1,0 +1,815 @@
+{
+  "berapa-lama-mengunjungi-museum-wayang": {
+    "title": "How Long to Spend at the Wayang Museum",
+    "h1": "How Long to Spend at the Wayang Museum",
+    "description": "Most visitors need one to two hours for the main exhibits. Allow longer for a puppet performance, a family visit or another museum around Fatahillah Square.",
+    "lead": "Most visitors need one to two hours for the main exhibits. Allow longer for a puppet performance, a family visit or another museum around Fatahillah Square.",
+    "sections": [
+      {
+        "id": "estimasi",
+        "heading": "Suggested visit length",
+        "bullets": [
+          "Main displays of puppets, masks and dolls: about 1–1½ hours.",
+          "With the immersive or interactive area: up to two hours.",
+          "With a performance or a guide: two to three hours."
+        ]
+      },
+      {
+        "id": "gabung",
+        "heading": "Combine the museum with Kota Tua",
+        "paragraphs": [
+          "The Wayang Museum is next to Fatahillah Square and close to the Jakarta History Museum, so you can make a half-day or full-day outing of it.",
+          "Use the half-day and full-day Kota Tua itineraries to plan your stops."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is one hour enough?",
+        "a": "It is enough for the main exhibits. Allow extra time for the immersive area and performances."
+      },
+      {
+        "q": "Is it worth visiting with children?",
+        "a": "Yes, especially if you plan an interactive visit. See the family guide to the Wayang Museum."
+      }
+    ]
+  },
+  "fasilitas-museum-wayang": {
+    "title": "Facilities at the Wayang Museum",
+    "h1": "Facilities at the Wayang Museum",
+    "description": "The museum has galleries of puppets, masks and dolls, with interactive and immersive features introduced in the 2025 renovation. Ask museum staff about restrooms, prayer facilities and other services before your visit.",
+    "lead": "The museum has galleries of puppets, masks and dolls, with interactive and immersive features introduced in the 2025 renovation. Ask museum staff about restrooms, prayer facilities and other services before your visit.",
+    "sections": [
+      {
+        "id": "ruang",
+        "heading": "Galleries and exhibits",
+        "paragraphs": [
+          "The Jakarta provincial government’s 24 January 2025 announcement describes puppet, mask and doll displays with interactive and immersive experiences.",
+          "Ask staff which rooms and equipment are in use, and follow the exhibit labels as you go."
+        ]
+      },
+      {
+        "id": "pengunjung",
+        "heading": "Visitor facilities",
+        "bullets": [
+          "Restrooms, prayer space and basic visitor assistance: ask staff what is available.",
+          "Upper floors, wheelchair access and assistance: see the accessibility guide.",
+          "Food, ATMs and accommodation are available outside the museum through separate providers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is there an immersive area?",
+        "a": "The 2025 renovation introduced immersive and interactive features. Ask which rooms are operating on your date."
+      },
+      {
+        "q": "Are there restrooms and a prayer room?",
+        "a": "Ask at the entrance for their availability and location."
+      }
+    ]
+  },
+  "museum-wayang-untuk-anak": {
+    "title": "Visiting the Wayang Museum with Children",
+    "h1": "Visiting the Wayang Museum with Children",
+    "description": "The puppets, masks, dolls and interactive displays make the museum a good family stop. Allow one to two hours and add a break at nearby Fatahillah Square.",
+    "lead": "The puppets, masks, dolls and interactive displays make the museum a good family stop. Allow one to two hours and add a break at nearby Fatahillah Square.",
+    "sections": [
+      {
+        "id": "menarik",
+        "heading": "What children can look for",
+        "bullets": [
+          "Shadow puppets, wooden rod puppets, masks and dolls from different regions.",
+          "Interactive and immersive features introduced in the 2025 renovation.",
+          "Characters children can recognise through familiar stories and folktales."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Tips for parents",
+        "paragraphs": [
+          "Keep the museum visit to one or two hours so children have time and energy for the square.",
+          "Ask about accessible restrooms and prayer facilities before arriving.",
+          "See the Kota Tua family itinerary for a route that connects the museums and outdoor stops."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What age is it suitable for?",
+        "a": "Primary-school children tend to get the most from the exhibits. Keep younger children close."
+      },
+      {
+        "q": "Are there activities specifically for children?",
+        "a": "Check the museum’s programme for your date. Children’s activities depend on the schedule."
+      }
+    ]
+  },
+  "kunjungan-sekolah-museum-wayang": {
+    "title": "School Visits to the Wayang Museum",
+    "h1": "School Visits to the Wayang Museum",
+    "description": "Arrange timing, group size and admission with the museum. Allow two to three hours when pairing a school visit with Fatahillah Square.",
+    "lead": "Arrange timing, group size and admission with the museum. Allow two to three hours when pairing a school visit with Fatahillah Square.",
+    "sections": [
+      {
+        "id": "persiapan",
+        "heading": "Before the school visit",
+        "bullets": [
+          "Agree a date and time with museum staff. The museum closes on Mondays.",
+          "Plan for enough supervising adults for the number of students.",
+          "Prepare notes or activities to help students focus on the exhibits."
+        ]
+      },
+      {
+        "id": "saat",
+        "heading": "During the visit",
+        "paragraphs": [
+          "Use labels and examples in the collection to discuss puppet characters and the regions they come from.",
+          "If time permits, walk across Fatahillah Square to the Jakarta History Museum."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Does a school group need to book?",
+        "a": "Contact the museum about your group in advance so staff can coordinate access."
+      },
+      {
+        "q": "How much is admission for students?",
+        "a": "Jakarta’s Regional Revenue Agency lists Rp5,000 for children and university students. Ask which category applies and what ID to show."
+      }
+    ]
+  },
+  "panduan-foto-museum-wayang": {
+    "title": "Photography at the Wayang Museum",
+    "h1": "Photography at the Wayang Museum",
+    "description": "Follow the museum’s photography instructions. Leave flash and tripods off sensitive displays, give other visitors space and ask staff about equipment. The shadow puppets and masks offer plenty of detail to photograph.",
+    "lead": "Follow the museum’s photography instructions. Leave flash and tripods off sensitive displays, give other visitors space and ask staff about equipment. The shadow puppets and masks offer plenty of detail to photograph.",
+    "sections": [
+      {
+        "id": "aturan",
+        "heading": "Photography rules",
+        "bullets": [
+          "Follow signs and directions from museum staff.",
+          "Avoid flash around light-sensitive objects.",
+          "Ask before setting up a tripod or using professional equipment."
+        ]
+      },
+      {
+        "id": "objek",
+        "heading": "What to photograph",
+        "paragraphs": [
+          "Look for fine cutwork on shadow puppets, the three-dimensional shapes of wayang golek and masks from different regions.",
+          "The museum facade and Fatahillah Square across from it are popular places for exterior photos."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I use flash?",
+        "a": "Avoid flash around sensitive objects and follow the rules posted in the gallery."
+      },
+      {
+        "q": "Can I film video?",
+        "a": "Ask museum staff. Video recording may have different rules from still photography."
+      }
+    ]
+  },
+  "ruang-immersif-museum-wayang": {
+    "title": "Immersive and Interactive Displays at the Wayang Museum",
+    "h1": "Immersive and Interactive Displays at the Wayang Museum",
+    "description": "The renovation unveiled on 24 January 2025 introduced immersive and interactive experiences for the puppet, mask and doll exhibits. Ask which displays are running on your visit date.",
+    "lead": "The renovation unveiled on 24 January 2025 introduced immersive and interactive experiences for the puppet, mask and doll exhibits. Ask which displays are running on your visit date.",
+    "sections": [
+      {
+        "id": "pembaruan",
+        "heading": "What changed in 2025",
+        "paragraphs": [
+          "The Jakarta provincial government’s announcement of 24 January 2025 describes interactive and immersive features as part of the renovation.",
+          "The features give visitors, including children, a more direct way to learn about wayang."
+        ]
+      },
+      {
+        "id": "konfirmasi",
+        "heading": "Plan for the immersive area",
+        "paragraphs": [
+          "Ask which rooms and equipment are operating, and whether there is a queue or a timed session."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the immersive area included in admission?",
+        "a": "It is part of a museum visit when running. Ask staff what admission covers on your date."
+      },
+      {
+        "q": "Do I need to reserve a spot?",
+        "a": "Ask whether the area uses timed sessions or limits the number of visitors."
+      }
+    ]
+  },
+  "sejarah-gedung-museum-wayang": {
+    "title": "History of the Wayang Museum Building",
+    "h1": "History of the Wayang Museum Building",
+    "description": "The Wayang Museum occupies a historic colonial site in Kota Tua. Earlier uses included a Dutch church and a warehouse, and the museum opened in 1975. Official records provide context for the dates and architectural details.",
+    "lead": "The Wayang Museum occupies a historic colonial site in Kota Tua. Earlier uses included a Dutch church and a warehouse, and the museum opened in 1975. Official records provide context for the dates and architectural details.",
+    "sections": [
+      {
+        "id": "arsitektur",
+        "heading": "Colonial architecture",
+        "paragraphs": [
+          "Look for colonial architectural features on the facade facing Jalan Pintu Besar Utara.",
+          "Accounts trace the site to a seventeenth-century Dutch church and later warehouse use before it became a museum."
+        ]
+      },
+      {
+        "id": "verifikasi",
+        "heading": "Where to read about the building",
+        "paragraphs": [
+          "The Ministry of Culture’s museum profile and Jakarta government records provide background on construction and renovations.",
+          "Dates can refer to different buildings or phases of the site, so follow what each source describes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "How old is the building?",
+        "a": "The site’s history goes back to the seventeenth century. Consult the official profile for dates of specific building phases."
+      },
+      {
+        "q": "Is this a historic building?",
+        "a": "It is one of Kota Tua’s older buildings. The relevant heritage authority can provide details of its protected status."
+      }
+    ]
+  },
+  "wayang-golek-dan-tradisinya": {
+    "title": "Wayang Golek and the Sundanese Rod-Puppet Tradition",
+    "h1": "Wayang Golek and the Sundanese Rod-Puppet Tradition",
+    "description": "Wayang golek uses three-dimensional wooden puppets that a puppeteer manipulates by hand using rods. In West Java, the Sundanese tradition is part of entertainment and ceremonial life.",
+    "lead": "Wayang golek uses three-dimensional wooden puppets that a puppeteer manipulates by hand using rods. In West Java, the Sundanese tradition is part of entertainment and ceremonial life.",
+    "sections": [
+      {
+        "id": "bentuk",
+        "heading": "Puppet forms and technique",
+        "paragraphs": [
+          "The puppets are carved from wood. The puppeteer uses a central rod and arm rods to control their movements.",
+          "Sundanese performances often draw on the Mahabharata as well as local comic stories."
+        ]
+      },
+      {
+        "id": "tradisi",
+        "heading": "Wayang golek in Sundanese life",
+        "paragraphs": [
+          "Performances are held for entertainment, celebrations and ritual occasions such as ruwatan.",
+          "The museum exhibits wayang golek alongside examples of shadow puppets for comparison."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where does wayang golek come from?",
+        "a": "It is associated with the Sundanese tradition of West Java and is known elsewhere as well."
+      },
+      {
+        "q": "Is it performed by hand or through shadows?",
+        "a": "The puppeteer moves the three-dimensional wooden puppets by hand with rods. Wayang kulit uses shadows on a screen."
+      }
+    ]
+  },
+  "perbedaan-wayang-kulit-dan-wayang-golek": {
+    "title": "Wayang Kulit and Wayang Golek Compared",
+    "h1": "Wayang Kulit and Wayang Golek Compared",
+    "description": "Wayang kulit uses flat hide puppets to cast shadows on a screen. Wayang golek uses three-dimensional wooden rod puppets. Their materials, staging techniques and regional traditions differ.",
+    "lead": "Wayang kulit uses flat hide puppets to cast shadows on a screen. Wayang golek uses three-dimensional wooden rod puppets. Their materials, staging techniques and regional traditions differ.",
+    "sections": [
+      {
+        "id": "banding",
+        "heading": "The main differences",
+        "bullets": [
+          "Material: buffalo hide for wayang kulit, wood for wayang golek.",
+          "Form: thin and flat for wayang kulit, carved in three dimensions for wayang golek.",
+          "Technique: projected shadows for wayang kulit, visible rod-controlled movement for wayang golek.",
+          "Regional traditions: diverse forms of wayang kulit, with wayang golek strongly associated with Sunda."
+        ]
+      },
+      {
+        "id": "museum",
+        "heading": "Compare them at the Wayang Museum",
+        "paragraphs": [
+          "See both types in the collection and compare how their build affects movement and appearance.",
+          "The separate guides to wayang kulit and wayang golek explain each form in more detail."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which tradition is older?",
+        "a": "Both have long histories. Wayang kulit is more frequently associated with early court traditions."
+      },
+      {
+        "q": "Which is easier for children to watch?",
+        "a": "Children often find the three-dimensional figures of wayang golek easier to follow directly."
+      }
+    ]
+  },
+  "tradisi-wayang-indonesia": {
+    "title": "Indonesia’s Wayang Traditions",
+    "h1": "Indonesia’s Wayang Traditions",
+    "description": "Wayang combines storytelling, puppets and gamelan music. Many regions have their own forms, and UNESCO recognises Indonesian wayang puppet theatre as intangible cultural heritage.",
+    "lead": "Wayang combines storytelling, puppets and gamelan music. Many regions have their own forms, and UNESCO recognises Indonesian wayang puppet theatre as intangible cultural heritage.",
+    "sections": [
+      {
+        "id": "nusantara",
+        "heading": "Regional forms",
+        "paragraphs": [
+          "Forms include wayang kulit, wayang golek, wayang beber and others, each with its own regional practices.",
+          "The Wayang Museum brings together examples from different parts of Indonesia."
+        ]
+      },
+      {
+        "id": "unesco",
+        "heading": "UNESCO recognition",
+        "paragraphs": [
+          "UNESCO lists Wayang puppet theatre as intangible cultural heritage.",
+          "The guide to UNESCO and wayang explains what the listing covers."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is at the centre of a wayang performance?",
+        "a": "A dalang tells a story, often drawn from the Ramayana, Mahabharata or a local tradition, to gamelan accompaniment."
+      },
+      {
+        "q": "Does UNESCO recognise it?",
+        "a": "Yes. UNESCO recognises Indonesian wayang puppet theatre as intangible cultural heritage."
+      }
+    ]
+  },
+  "boneka-mancanegara-di-museum-wayang": {
+    "title": "International Puppets at the Wayang Museum",
+    "h1": "International Puppets at the Wayang Museum",
+    "description": "Alongside Indonesian wayang, the museum holds puppets from other countries. Comparing them brings out differences and similarities in puppet theatre across cultures.",
+    "lead": "Alongside Indonesian wayang, the museum holds puppets from other countries. Comparing them brings out differences and similarities in puppet theatre across cultures.",
+    "sections": [
+      {
+        "id": "perbandingan",
+        "heading": "Puppet theatre around the world",
+        "paragraphs": [
+          "The international collection illustrates puppet designs and operating techniques from other cultures.",
+          "These objects put Indonesia’s wayang traditions in the wider context of world puppet theatre."
+        ]
+      },
+      {
+        "id": "catatan",
+        "heading": "Reading the exhibit labels",
+        "paragraphs": [
+          "Use the gallery labels to identify the origin and type of individual puppets.",
+          "Displays change, so focus on the pieces shown in the galleries during your visit."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which countries are represented?",
+        "a": "Several countries are represented. Read the exhibit labels for the origin of each puppet."
+      },
+      {
+        "q": "Is this the museum’s main focus?",
+        "a": "The principal focus is Indonesian wayang. International puppets give visitors a point of comparison."
+      }
+    ]
+  },
+  "gamelan-dan-pertunjukan-wayang": {
+    "title": "Gamelan and Wayang Performance",
+    "h1": "Gamelan and Wayang Performance",
+    "description": "Gamelan accompanies the wayang performance. The dalang tells the story and moves the puppets, supported by gamelan musicians known as nayaga and a vocalist called the sinden.",
+    "lead": "Gamelan accompanies the wayang performance. The dalang tells the story and moves the puppets, supported by gamelan musicians known as nayaga and a vocalist called the sinden.",
+    "sections": [
+      {
+        "id": "peran",
+        "heading": "Roles in a performance",
+        "bullets": [
+          "Dalang: directs the performance, moves the puppets and tells the story.",
+          "Nayaga: play the accompanying gamelan instruments.",
+          "Sinden: sings the vocal lines."
+        ]
+      },
+      {
+        "id": "museum",
+        "heading": "At the Wayang Museum",
+        "paragraphs": [
+          "The collection introduces the performance tradition, and some museum programmes feature live performances.",
+          "See the museum’s performance guide for dates and programme information."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What is gamelan?",
+        "a": "It is a traditional Indonesian ensemble, often built around metallophones and gongs. It accompanies the wayang performance."
+      },
+      {
+        "q": "Who is the dalang?",
+        "a": "The dalang leads the performance as puppeteer and storyteller."
+      }
+    ]
+  },
+  "wayang-warisan-budaya-unesco": {
+    "title": "Wayang and UNESCO Intangible Cultural Heritage",
+    "h1": "Wayang and UNESCO Intangible Cultural Heritage",
+    "description": "UNESCO recognises Indonesian wayang puppet theatre. The listing covers the living tradition of performance, storytelling and music. The museum gives visitors a place to learn about that tradition.",
+    "lead": "UNESCO recognises Indonesian wayang puppet theatre. The listing covers the living tradition of performance, storytelling and music. The museum gives visitors a place to learn about that tradition.",
+    "sections": [
+      {
+        "id": "pengakuan",
+        "heading": "What UNESCO recognises",
+        "paragraphs": [
+          "Wayang puppet theatre appears on UNESCO’s Representative List of the Intangible Cultural Heritage of Humanity.",
+          "The listing applies to the living cultural practice rather than a designation for the museum building."
+        ]
+      },
+      {
+        "id": "klarifikasi",
+        "heading": "The tradition and the museum",
+        "bullets": [
+          "The Wayang Museum building does not have a UNESCO World Heritage designation.",
+          "The intangible heritage listing concerns the wayang tradition.",
+          "The museum is a place to learn about the tradition through its collection and programmes."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is the Wayang Museum a UNESCO World Heritage Site?",
+        "a": "The UNESCO listing concerns the wayang puppet theatre tradition. The museum building has a separate status."
+      },
+      {
+        "q": "When was wayang recognised?",
+        "a": "UNESCO’s listing gives the proclamation and inscription dates for Wayang puppet theatre."
+      }
+    ]
+  },
+  "tempat-makan-dekat-museum-wayang": {
+    "title": "Where to Eat near the Wayang Museum",
+    "h1": "Where to Eat near the Wayang Museum",
+    "description": "The streets around the museum and Fatahillah Square have Betawi food stalls, cafés and restaurants. Choose a stop for breakfast, lunch or an afternoon break, and check opening hours before going.",
+    "lead": "The streets around the museum and Fatahillah Square have Betawi food stalls, cafés and restaurants. Choose a stop for breakfast, lunch or an afternoon break, and check opening hours before going.",
+    "sections": [
+      {
+        "id": "jenis",
+        "heading": "Food choices around Kota Tua",
+        "bullets": [
+          "Betawi dishes including soto Betawi, nasi uduk and kerak telor.",
+          "Cafés and restaurants around Fatahillah Square.",
+          "Street snacks along the roads around Kota Tua."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "How to choose a place",
+        "paragraphs": [
+          "Check the map for current opening hours, reviews and location, as businesses can change.",
+          "Use the menu on site for current dishes and prices.",
+          "See the Betawi food and street-snack guides if you are deciding what to order."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are there restaurants by Fatahillah Square?",
+        "a": "Several cafés and eateries surround the square. Check the map for those open on your date."
+      },
+      {
+        "q": "Is food expensive?",
+        "a": "Prices vary. Compare menus and check prices before ordering."
+      }
+    ]
+  },
+  "cafe-dekat-museum-wayang": {
+    "title": "Cafés near the Wayang Museum",
+    "h1": "Cafés near the Wayang Museum",
+    "description": "Kota Tua has several cafés where you can rest after the museums. Choose by atmosphere and check current opening hours before heading out, as venues can change.",
+    "lead": "Kota Tua has several cafés where you can rest after the museums. Choose by atmosphere and check current opening hours before heading out, as venues can change.",
+    "sections": [
+      {
+        "id": "istirahat",
+        "heading": "Where to take a break",
+        "paragraphs": [
+          "Cafés around Fatahillah Square and Kali Besar make easy stops between sightseeing and walking.",
+          "Some have Wi-Fi and comfortable seating."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Choosing a café",
+        "bullets": [
+          "Check current hours and recent reviews on the map.",
+          "Visit outside peak hours if you prefer a quieter seat.",
+          "Check prices before ordering."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Are cafés open in the morning?",
+        "a": "Hours vary by café. Check the map before setting out."
+      },
+      {
+        "q": "Are there cafés within walking distance of the museum?",
+        "a": "Yes. Several are a short walk from the entrance."
+      }
+    ]
+  },
+  "kuliner-betawi-sekitar-kota-tua": {
+    "title": "Betawi Food around Jakarta’s Old Town",
+    "h1": "Betawi Food around Jakarta’s Old Town",
+    "description": "Try dishes such as soto Betawi, kerak telor, nasi uduk, rujak juhi and es selendang mayang as part of a visit to Kota Tua. Use the map to find sellers.",
+    "lead": "Try dishes such as soto Betawi, kerak telor, nasi uduk, rujak juhi and es selendang mayang as part of a visit to Kota Tua. Use the map to find sellers.",
+    "sections": [
+      {
+        "id": "jenis",
+        "heading": "Common Betawi dishes",
+        "bullets": [
+          "Soto Betawi: a meat soup with a coconut-milk or milk-based broth.",
+          "Kerak telor: a griddled egg snack with toasted coconut.",
+          "Nasi uduk: coconut rice served with side dishes.",
+          "Rujak juhi, a salad with dried squid, and es selendang mayang, a chilled dessert drink."
+        ]
+      },
+      {
+        "id": "cicip",
+        "heading": "How to try the dishes",
+        "paragraphs": [
+          "Choose a clean-looking stall that clearly displays prices.",
+          "Ask for the price list before ordering.",
+          "Availability varies by time of day, so choose among dishes currently being served."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What local foods are associated with Kota Tua?",
+        "a": "Kerak telor and soto Betawi are two familiar choices."
+      },
+      {
+        "q": "Is it halal?",
+        "a": "Many Betawi dishes can be halal. Check the vendor’s labelling and ask about ingredients if needed."
+      }
+    ]
+  },
+  "jajanan-khas-kota-tua": {
+    "title": "Street Snacks in Kota Tua Jakarta",
+    "h1": "Street Snacks in Kota Tua Jakarta",
+    "description": "Kerak telor, es dawet, fried snacks and other Betawi treats make a convenient stop during a Kota Tua walk. Choose a clean stall and confirm prices before buying.",
+    "lead": "Kerak telor, es dawet, fried snacks and other Betawi treats make a convenient stop during a Kota Tua walk. Choose a clean stall and confirm prices before buying.",
+    "sections": [
+      {
+        "id": "contoh",
+        "heading": "Snacks and drinks to try",
+        "bullets": [
+          "Kerak telor: a signature egg snack often found around Kota Tua.",
+          "Es dawet or es campur: chilled sweet drinks or desserts.",
+          "Fritters and bananas: simple snacks between stops."
+        ]
+      },
+      {
+        "id": "aman",
+        "heading": "Tips when buying from a stall",
+        "paragraphs": [
+          "Look for stalls that prepare and serve food hygienically.",
+          "Ask about the price before buying.",
+          "Avoid food that has been sitting in the sun for a long time."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Where can I look for kerak telor?",
+        "a": "Try around Fatahillah Square and check the map for sellers."
+      },
+      {
+        "q": "How much does street food cost?",
+        "a": "Prices vary with the dish and stall. Ask before you order."
+      }
+    ]
+  },
+  "rute-jalan-kaki-kota-tua-2-jam": {
+    "title": "Two-Hour Walking Route through Kota Tua",
+    "h1": "Two-Hour Walking Route through Kota Tua",
+    "description": "Start at the Wayang Museum, cross Fatahillah Square, follow Kali Besar and finish at Jakarta Kota Station. This route is designed for a short visit.",
+    "lead": "Start at the Wayang Museum, cross Fatahillah Square, follow Kali Besar and finish at Jakarta Kota Station. This route is designed for a short visit.",
+    "sections": [
+      {
+        "id": "rute",
+        "heading": "Walking order",
+        "bullets": [
+          "00:00 — Start at the Wayang Museum. Allow roughly one to 1½ hours depending on your pace.",
+          "01:00 — Target Fatahillah Square and its surroundings for a 15-minute stop.",
+          "01:30 — Walk along Kali Besar for about 30 minutes.",
+          "02:00 — Finish at Jakarta Kota Station for the return trip."
+        ]
+      },
+      {
+        "id": "catatan",
+        "heading": "Adjusting the pace",
+        "paragraphs": [
+          "Timings are estimates. Allow extra time for rest or photos if needed.",
+          "Check museum hours before setting off. Many museums close on Mondays."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is two hours enough?",
+        "a": "Yes for an overview of Kota Tua if you limit indoor stops."
+      },
+      {
+        "q": "Can I walk the route safely?",
+        "a": "Use the route in daylight and watch for traffic at crossings."
+      }
+    ]
+  },
+  "itinerary-setengah-hari-kota-tua": {
+    "title": "Half-Day Museum Itinerary in Kota Tua",
+    "h1": "Half-Day Museum Itinerary in Kota Tua",
+    "description": "Half a day gives you time for the Wayang Museum, another museum around Fatahillah Square, a walk and a café break. Begin in the morning for a relaxed pace.",
+    "lead": "Half a day gives you time for the Wayang Museum, another museum around Fatahillah Square, a walk and a café break. Begin in the morning for a relaxed pace.",
+    "sections": [
+      {
+        "id": "rute",
+        "heading": "Suggested order",
+        "bullets": [
+          "09:00 — Wayang Museum, about 1½ hours.",
+          "10:30 — Fatahillah Square and the Jakarta History Museum, about 1½ hours.",
+          "12:00 — Lunch around Kota Tua.",
+          "13:30 — Optional stop at Kali Besar or one of the banking museums."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Planning tips",
+        "paragraphs": [
+          "Many museums close on Mondays. Choose another day for the full museum route.",
+          "Check hours and tickets for each destination in the visitor guides.",
+          "Take water and a hat for outdoor stretches."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "When should I start?",
+        "a": "Start around 09:00 to give yourself more time at each stop."
+      },
+      {
+        "q": "Should I allow a full day?",
+        "a": "Half a day covers the highlights. A full day gives you more time for the other museums and neighbourhoods."
+      }
+    ]
+  },
+  "wisata-kota-tua-saat-hujan": {
+    "title": "Visiting Kota Tua on a Rainy Day",
+    "h1": "Visiting Kota Tua on a Rainy Day",
+    "description": "Build a rainy-day trip around museums and indoor cafés. Keep the walking legs short, bring an umbrella and check museum schedules, especially on Mondays.",
+    "lead": "Build a rainy-day trip around museums and indoor cafés. Keep the walking legs short, bring an umbrella and check museum schedules, especially on Mondays.",
+    "sections": [
+      {
+        "id": "dalam",
+        "heading": "Indoor stops",
+        "bullets": [
+          "The Wayang Museum and the museums around Fatahillah Square.",
+          "A café where you can wait for rain to ease.",
+          "Book or souvenir shops around the square."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Getting around in rain",
+        "paragraphs": [
+          "Carry an umbrella and wear comfortable shoes.",
+          "Check opening hours. Many museums close on Mondays.",
+          "Pick nearby museums to reduce walking in the rain."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Can I still walk around?",
+        "a": "Yes. During heavy rain, keep outdoor stretches short and spend longer at indoor stops."
+      },
+      {
+        "q": "What should I prioritise?",
+        "a": "Choose an indoor museum and a nearby café."
+      }
+    ]
+  },
+  "wisata-kota-tua-bersama-anak": {
+    "title": "Kota Tua Jakarta with Children",
+    "h1": "Kota Tua Jakarta with Children",
+    "description": "Plan a three- to four-hour family outing with the visual displays at the Wayang Museum, a break outdoors in Fatahillah Square and a café stop.",
+    "lead": "Plan a three- to four-hour family outing with the visual displays at the Wayang Museum, a break outdoors in Fatahillah Square and a café stop.",
+    "sections": [
+      {
+        "id": "rute",
+        "heading": "Family route",
+        "bullets": [
+          "Begin with the puppet collection at the Wayang Museum.",
+          "Make time for children to walk and move around in Fatahillah Square.",
+          "Choose a café with comfortable seating for a rest.",
+          "Take an indoor break during the midday heat."
+        ]
+      },
+      {
+        "id": "tips",
+        "heading": "Family visit tips",
+        "paragraphs": [
+          "Bring water, snacks and hats.",
+          "Ask museum staff about restrooms and prayer facilities.",
+          "Use the Wayang Museum family guide for practical preparations."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "What age is it suitable for?",
+        "a": "Primary-school children often get the most from the combination of displays and outdoor stops."
+      },
+      {
+        "q": "How long should we allow?",
+        "a": "About three to four hours including breaks."
+      }
+    ]
+  },
+  "wisata-kota-tua-hemat": {
+    "title": "Kota Tua Jakarta on a Budget",
+    "h1": "Kota Tua Jakarta on a Budget",
+    "description": "Use a KRL commuter train or TransJakarta bus, visit Fatahillah Square for free and choose a museum with affordable admission, such as the Wayang Museum.",
+    "lead": "Use a KRL commuter train or TransJakarta bus, visit Fatahillah Square for free and choose a museum with affordable admission, such as the Wayang Museum.",
+    "sections": [
+      {
+        "id": "hemat",
+        "heading": "Ways to reduce costs",
+        "bullets": [
+          "Use KRL or TransJakarta and avoid parking costs.",
+          "Walk through Fatahillah Square and the surrounding streets for free.",
+          "Check museum ticket categories. Children and university students may qualify for lower prices."
+        ]
+      },
+      {
+        "id": "makan",
+        "heading": "Inexpensive food stops",
+        "paragraphs": [
+          "Try snacks or a local food stall to keep meal costs down.",
+          "Bring drinking water.",
+          "Use the Betawi food and street-snack guides for affordable options."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Is Kota Tua free to visit?",
+        "a": "Fatahillah Square is free. Museums have separate admission."
+      },
+      {
+        "q": "What is an inexpensive way to get there?",
+        "a": "Take KRL to Jakarta Kota Station and walk to the square."
+      }
+    ]
+  },
+  "museum-wayang-vs-museum-sejarah-jakarta": {
+    "title": "Wayang Museum or Jakarta History Museum?",
+    "h1": "Wayang Museum or Jakarta History Museum?",
+    "description": "The Wayang Museum focuses on puppets, masks and the performance tradition. The Jakarta History Museum tells the story of Batavia and Jakarta. Both are near Fatahillah Square, so you can choose by interest or see both.",
+    "lead": "The Wayang Museum focuses on puppets, masks and the performance tradition. The Jakarta History Museum tells the story of Batavia and Jakarta. Both are near Fatahillah Square, so you can choose by interest or see both.",
+    "sections": [
+      {
+        "id": "beda",
+        "heading": "What each museum covers",
+        "bullets": [
+          "Wayang Museum: puppetry, visual culture and performance traditions.",
+          "Jakarta History Museum: city history, the colonial period and archaeology.",
+          "Both museums are on the edge of Fatahillah Square."
+        ]
+      },
+      {
+        "id": "pilih",
+        "heading": "Which visit to prioritise",
+        "paragraphs": [
+          "Choose the Wayang Museum for puppetry and a child-friendly visual collection.",
+          "Choose the Jakarta History Museum for the city’s history.",
+          "Pick one on a short visit or allow enough time for both."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "q": "Which is more interesting?",
+        "a": "That depends on whether you are more interested in puppetry or the history of Jakarta. The museums complement each other."
+      },
+      {
+        "q": "Can I visit both with one ticket?",
+        "a": "They have separate admission. Check each museum’s ticket arrangements."
+      }
+    ]
+  }
+}
