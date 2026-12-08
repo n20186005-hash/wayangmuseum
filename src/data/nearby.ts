@@ -1,3 +1,4 @@
+import { nearbyGoogleRating, nearbyPlaceId } from './nearby-google';
 import editorial from './nearby-editorial.json';
 import { managementFor } from './nearby-management';
 import { harborRouteSlug, harborRouteStops } from './kali-besar-route';
@@ -96,8 +97,9 @@ const legacy: Record<string, [string, string, string, string]> = {
   'museum-bahari': ['Museum Bahari', 'Maritime Museum', 'Jalan Pasar Ikan No. 1, Penjaringan', 'https://dinaskebudayaan.jakarta.go.id/museum-bahari'],
 };
 
-function maps(query: string) {
-  return `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+function maps(query: string, placeId?: string) {
+  const url = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}`;
+  return placeId ? `${url}&query_place_id=${encodeURIComponent(placeId)}` : url;
 }
 
 export function destination(slug: string, locale: Locale) {
@@ -112,12 +114,13 @@ export function destination(slug: string, locale: Locale) {
   const query = `${place?.id ?? old[0]}, ${location}, Jakarta, Indonesia`;
   const area = place?.area ?? (oldKey === 'museum-bahari' ? 'pesisir' : 'kota-tua');
   const key = place?.slug ?? oldKey;
+  const placeId = nearbyPlaceId(key);
   const photo = place?.photo ?? (legacyPhotos as Record<string, string>)[oldKey];
   return {
     label,
     location,
-    map: maps(query),
-    directions: `https://www.google.com/maps/dir/?api=1&origin=Museum+Wayang%2C+Jakarta&destination=${encodeURIComponent(query)}&travelmode=${area === 'kota-tua' || area === 'glodok' ? 'walking' : 'transit'}`,
+    map: maps(query, placeId),
+    directions: `https://www.google.com/maps/dir/?api=1&origin=Museum+Wayang%2C+Jakarta&destination=${encodeURIComponent(query)}${placeId ? `&destination_place_id=${encodeURIComponent(placeId)}` : ''}&travelmode=${area === 'kota-tua' || area === 'glodok' ? 'walking' : 'transit'}`,
     access: access[place?.slug ?? oldKey]?.[lang],
     transport: place && ['rumah-si-pitung', 'masjid-al-alam-marunda'].includes(place.slug)
       ? (lang ? 'Set a drop-off in the old village in Marunda. Walk the final stretch between the stilt house and the mosque.' : 'Atur titik turun di kampung lama Marunda. Lanjutkan berjalan kaki antara rumah panggung dan masjid.')
@@ -126,7 +129,7 @@ export function destination(slug: string, locale: Locale) {
     management: place ? managementFor(key, locale) : undefined,
     history: place ? editorial[place.slug as keyof typeof editorial][locale].history : undefined,
     source: place ? (localSources[place.slug] ?? place.reference) : old[3],
-    rating: ratings[key],
+    rating: nearbyGoogleRating(key) ?? (ratings[key] && { ...ratings[key], channel: undefined }),
     photo: photo ? { path: `/assets/nearby/${key}.webp`, source: photo } : undefined,
     isNew: Boolean(place),
   };

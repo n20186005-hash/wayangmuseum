@@ -73,7 +73,7 @@ const schema = {
     <h1>{c.h1}</h1>
     <p class="lead">{c.lead}</p>
     {c.updated && <p class="updated">{id ? 'Diperiksa' : 'Checked'} {c.updated}</p>}
-    {visit?.rating && <p><a href={visit.rating.source}>{visit.rating[locale]} · {id ? 'Sumber data Google Maps' : 'Google Maps data source'}</a></p>}
+    {visit?.rating && <p><a href={visit.rating.source}>{visit.rating[locale]} · {visit.rating.channel ?? (id ? 'Sumber data Google Maps' : 'Google Maps data source')}</a></p>}
     {visit && <a href={visit.map}>Google Maps ↗</a>}
   </div></section>
   {visit?.management && <section id="pengelola" class="section soft"><div class="wrap">
