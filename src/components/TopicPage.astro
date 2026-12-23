@@ -9,6 +9,8 @@ interface Props { content: TopicContent; locale: Locale; hasEn: boolean; }
 const { content, locale, hasEn } = Astro.props;
 const c = content;
 const id = locale === 'id';
+const showOldCityTour = locale === 'en' && c.slug === 'itinerary-setengah-hari-kota-tua';
+const oldCityTourUrl = 'https://www.viator.com/en-HK/tours/Jakarta/Private-Tour-Half-Day-Jakarta-Old-City-Tour/d4633-45894P9?pid=P00339361&mcid=42383&medium=link&campaign=wayangmuseum-old-city-tour';
 const visit = destination(c.slug, locale);
 const extraFaq = visit?.profile ? [
   {
@@ -97,6 +99,14 @@ const schema = {
     {visit?.rating && <p><a href={visit.rating.source}>{visit.rating[locale]} · {visit.rating.channel ?? (id ? 'Sumber data Google Maps' : 'Google Maps data source')}</a></p>}
     {visit && <p><a href={visit.map}>Google Maps ↗</a> · <a href="#informasi-dasar">{id ? 'Informasi dasar' : 'At a glance'}</a> · <a href="#tiket">{id ? 'Tiket' : 'Tickets'}</a></p>}
   </div></section>
+  {showOldCityTour && <section class="section soft" aria-labelledby="old-city-tour-title"><div class="wrap">
+    <h2 id="old-city-tour-title">Private half-day tour of Jakarta Old City</h2>
+    <p>MAM Holidays Indonesia lists an approximately five-hour tour with an English-speaking private guide and round-trip transport in a private air-conditioned vehicle. The itinerary lists about one hour each at the Wayang Museum and Jakarta History Museum, with admission to both included.</p>
+    <p>Confirm museum access for your date with the operator, especially on Mondays. Performances and access to specific rooms depend on the museum’s schedule. Viator lists wheelchair access as unavailable on this tour.</p>
+    <p>The self-guided itinerary below is free to use. For a self-guided visit, check admission separately at each museum.</p>
+    <p id="old-city-tour-disclosure">Affiliate link. If you book through this link, this site may earn a commission.</p>
+    <a class="button button-gold tour-booking" href={oldCityTourUrl} rel="sponsored" aria-describedby="old-city-tour-disclosure">Book the Old City tour on Viator</a>
+  </div></section>}
   {visit?.profile && <DestinationGuide visit={visit} locale={locale} content={c} />}
   {isMuseumTopic && <section class="section soft"><div class="wrap">
     <h2>{id ? 'Informasi Museum Wayang' : 'Wayang Museum visitor information'}</h2>
@@ -107,6 +117,7 @@ const schema = {
     <section id={sec.id} class="section"><div class="wrap">
       <h2>{sec.heading}</h2>
       {sec.paragraphs && sec.paragraphs.map(p => <p>{p}</p>)}
+      {showOldCityTour && sec.id === 'tips' && <p><a href="https://www.bmkg.go.id/cuaca/prakiraan-cuaca/31.73.03.1008">Check BMKG’s official forecast for Pinangsia</a></p>}
       {sec.bullets && <ul class="bullets">{sec.bullets.map(b => <li>{b}</li>)}</ul>}
     </div></section>
   ))}
@@ -145,3 +156,25 @@ const schema = {
   )}
 </article></main><script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>
 </TopicLayout>
+
+<style>
+  .tour-booking {
+    width: 100%;
+    min-height: 64px;
+    font-size: 18px;
+    font-weight: 700;
+    text-align: center;
+  }
+
+  .tour-booking:focus-visible {
+    outline: 3px solid var(--indigo);
+    outline-offset: 4px;
+  }
+
+  @media (min-width: 761px) {
+    .tour-booking {
+      width: auto;
+      min-width: 280px;
+    }
+  }
+</style>
