@@ -1,0 +1,13 @@
+---
+import TopicLayout from '../layouts/TopicLayout.astro';
+import { mapGuide } from '../data/map-guide.mjs';
+import '../styles/jakarta.css';
+interface Props { locale: 'id' | 'en' }
+const { locale } = Astro.props;
+const slug = 'jakarta-travel-map';
+const altHref = (locale === 'id' ? '/en/' : '/') + slug + '/';
+const { title, description, body } = mapGuide(locale);
+---
+<TopicLayout {locale} {title} {description} {slug} {altHref} hasEn>
+  <Fragment set:html={body} />
+</TopicLayout>

@@ -145,6 +145,9 @@ const schema = {
     </div></section>
   )}
   <section class="section"><div class="wrap">
+    {['itinerary-setengah-hari-kota-tua','itinerary-sehari-di-kota-tua'].includes(c.slug) && (
+      <p><a href={homeHref + 'jakarta-travel-map/'}>{id ? 'Peta wisata Jakarta · lima rute' : 'Jakarta travel map · five routes'}</a></p>
+    )}
     <a href={id ? '/#sekitar' : '/en/#sekitar'}>{id ? 'Jelajahi tempat lain di sekitar Museum Wayang' : 'Explore more places around Wayang Museum'} ›</a>
   </div></section>
   {sources.length > 0 && (

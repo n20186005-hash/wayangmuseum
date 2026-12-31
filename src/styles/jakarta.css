@@ -1,0 +1,22 @@
+.jakarta { width:min(1050px,90%); margin:3rem auto; overflow-wrap:anywhere }
+.jakarta h1 { font-size:clamp(2.4rem,6vw,5rem) }
+.jakarta :is(header,section,p) { max-width:72ch; margin-inline:auto }
+.jakarta p,.jakarta h2,.jakarta h1 { margin-bottom:1.3rem }
+.jakarta section { border-top:5px solid var(--indigo); padding:2rem 0; margin-top:2rem }
+.jakarta h3 { font-weight:700; margin-bottom:.4rem }
+.jakarta section ol { list-style:decimal; padding-left:1.6rem }
+.jakarta a { text-decoration:underline; font-weight:700 }
+.jakarta .atlas { display:grid; grid-template-columns:minmax(0,1fr); gap:2rem; margin:2rem auto; max-width:540px }
+.jakarta figure { min-width:0; margin:0 }
+.jakarta figcaption { margin-bottom:1rem }
+.jakarta [role=region] { overflow-x:auto; border-radius:12px }
+.jakarta svg { min-width:540px; width:540px; height:610px; display:block }
+.jakarta nav li { margin-bottom:1.2rem; line-height:1.65 }
+.jakarta nav a { display:block; padding:.4rem 0 }
+.jakarta b { display:inline-grid; place-items:center; width:2rem; height:2rem; border-radius:50%; color:white }
+.jakarta aside { background:#fffbef; padding:1.2rem; border-radius:12px }
+.jakarta .reserve { display:flex; align-items:center; justify-content:center; width:100%; min-height:64px; background:#1e2a52; color:white; padding:1rem; text-align:center; font-size:18px; border-radius:8px }
+.jakarta :focus-visible { outline:4px solid #005d88; outline-offset:4px }
+@media(min-width:980px) {
+  .jakarta .atlas { grid-template-columns:540px minmax(0,1fr); max-width:none; align-items:center }
+}
