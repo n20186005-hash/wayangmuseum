@@ -22,7 +22,7 @@ export function mapGuide(locale) {
   }).join('');
   const tour = locale === 'en' ? `<aside><h3>Prefer a private guide?</h3>
     <p>Compare the English-language Old City tour if you want help connecting the two museum collections. Check pickup, museum openings and access needs before booking. The operator sets the order. You can also walk the square independently and buy tickets separately.</p>
-    <p id="commission">We may earn a commission if you book through this affiliate link.</p>
+    <p id="commission">We may earn a commission if you book through this affiliate link. Read <a href="/en/privacy/">our privacy policy</a> and <a href="https://www.viator.com/support/privacyPolicy">Viator’s privacy policy</a>.</p>
     <a class="reserve" href="${oldCityTourUrl.replaceAll('&','&amp;')}" rel="sponsored" aria-describedby="commission">View the Old City tour on Viator</a></aside>` :
     '<aside><h3>Ingin ditemani pemandu?</h3><p>Tanyakan ketersediaan pemandu berbahasa Indonesia di loket sebelum membeli tiket. Untuk kunjungan mandiri, mulai dari alun-alun dan beli tiket di masing-masing museum.</p></aside>';
   const body = `<main id="konten" class="jakarta">
